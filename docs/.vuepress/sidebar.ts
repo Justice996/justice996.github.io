@@ -113,7 +113,7 @@ export const sidebar = [
             },
             {
                 text: '企业微信开发',
-                link: '/skill/wecom',
+                link: '/skill/wecom/',
                 children: [
                     {
                         text: '如何配置本地开发环境?',

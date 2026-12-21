@@ -1,5 +1,6 @@
 // @ts-ignore
 import { defineClientConfig } from 'vuepress/client'
+import Layout from './Layouts/Layout.vue'
 // @ts-ignore
 import Home from './Layouts/Home.vue'
 // // @ts-ignore
@@ -15,6 +16,7 @@ export default defineClientConfig({
     },
     rootComponents: [],
     layouts: {
+        Layout,
         Home,
         Snake
     }

@@ -1,0 +1,201 @@
+.directory {
+  --accent: color-mix(in srgb, var(--vp-c-accent) 76%, var(--vp-c-text));
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  height: 100%;
+  padding: 1rem 0.875rem 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+
+  svg {
+    width: 1.1rem;
+    height: 1.1rem;
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  button, select {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--vp-c-text-mute);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  button:hover, select:hover { color: var(--accent); }
+
+  :is(button, select, a):focus-visible {
+    outline: 2px solid var(--vp-c-accent);
+    outline-offset: -2px;
+  }
+
+  small {
+    font-size: 0.78rem;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    color: var(--vp-c-text-mute);
+  }
+}
+
+.directory-heading, .directory-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: none;
+  padding-inline: 0.25rem;
+
+  button, select { font-size: 0.8rem; min-height: 1.9rem; }
+
+  select {
+    display: block;
+    width: auto;
+    max-width: 65%;
+    text-align: end;
+    background: var(--vp-c-bg);
+  }
+}
+
+.directory-heading strong { font-size: 1.1rem; }
+.directory-heading select { display: none; }
+
+.directory-search {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+  padding: 0 0.65rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 0.55rem;
+  background: var(--vp-c-control);
+  color: var(--vp-c-text-mute);
+
+  &:focus-within {
+    border-color: var(--vp-c-accent);
+    box-shadow: 0 0 0 3px var(--vp-c-accent-soft);
+  }
+
+  input {
+    flex: 1;
+    min-width: 0;
+    height: 2.35rem;
+    padding: 0;
+    background: none;
+    border: none;
+    outline: none;
+    font: inherit;
+    color: var(--vp-c-text);
+    &::placeholder { color: var(--vp-c-text-mute); }
+    &::-webkit-search-cancel-button { display: none; }
+  }
+
+  button { padding: 0.5rem; margin-right: -0.5rem; }
+}
+
+#directory-categories {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.3rem 0.45rem;
+  max-height: 50%;
+  overflow-y: auto;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--vp-c-divider);
+  scrollbar-width: thin;
+
+  button {
+    gap: 0.45rem;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    color: var(--vp-c-text);
+    font-size: 0.87rem;
+    text-align: start;
+    overflow-wrap: anywhere;
+
+    svg { color: var(--vp-c-text-mute); }
+    small { margin-left: auto; }
+    &:hover { background: var(--vp-c-control); }
+
+    &[aria-pressed="true"] {
+      color: var(--accent);
+      background: var(--vp-c-accent-soft);
+      font-weight: 600;
+      svg, small { color: inherit; }
+    }
+  }
+}
+
+.directory-summary {
+  padding-block: 0.65rem 0.35rem;
+  strong { font-size: 1rem; }
+  small { margin-left: 0.25rem; }
+}
+
+.directory-list {
+  position: relative;
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding-bottom: 1rem;
+
+  a, .directory-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0.65rem;
+    border-radius: 0.45rem;
+    overflow-wrap: anywhere;
+  }
+
+  .overview, .directory-group {
+    margin-top: 0.65rem;
+    color: var(--vp-c-text-mute);
+    font-size: 0.82rem;
+    font-weight: 600;
+    &:first-child { margin-top: 0; }
+  }
+
+  a:hover { color: var(--accent); background: var(--vp-c-control); }
+
+  a[aria-current="page"] {
+    color: var(--accent);
+    background: var(--vp-c-accent-soft);
+    box-shadow: inset 3px 0 var(--vp-c-accent);
+    font-weight: 600;
+  }
+}
+
+.directory-empty {
+  padding-top: 1.5rem;
+  text-align: center;
+  color: var(--vp-c-text-mute);
+  button { margin: 0.5rem auto; color: var(--accent); }
+}
+
+@media (max-width: 959px) {
+  .directory { padding: 0.75rem 0.6rem 0; }
+  #directory-categories button { padding-inline: 0.3rem; gap: 0.28rem; }
+  .directory-search input { font-size: 1rem; }
+}
+
+@media (max-height: 650px) {
+  .directory-heading button, #directory-categories { display: none; }
+  .directory-heading select { display: block; }
+  .directory-summary { padding-top: 0; }
+}
+
+// 收起后，键盘焦点应跳过屏幕外的目录。
+:global(.sidebar-collapsed .directory) { visibility: hidden; }
+
+@media (max-width: 719px) {
+  :global(.theme-container:not(.sidebar-open) .directory) { visibility: hidden; }
+}

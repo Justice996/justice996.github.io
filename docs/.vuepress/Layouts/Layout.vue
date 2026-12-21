@@ -1,19 +1,12 @@
-<script setup>
-import { Navbar, Sidebar, Content } from 'vuepress-theme-hope/client'
+<script setup lang="ts">
+import { Layout as HopeLayout } from 'vuepress-theme-hope/client'
+import ArticleDirectory from './ArticleDirectory.vue'
 </script>
 
 <template>
-  <div class="theme-container">
-    <Navbar />
-    <div class="theme-content">
-      <Content />
-    </div>
-  </div>
+  <HopeLayout>
+    <template #sidebarItems="items">
+      <ArticleDirectory v-if="items.length" :items="items" />
+    </template>
+  </HopeLayout>
 </template>
-
-<style>
-.theme-container {
-  padding-top: 3.6rem;
-  min-height: 100vh;
-}
-</style>

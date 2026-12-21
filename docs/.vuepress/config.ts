@@ -28,6 +28,10 @@ export default defineUserConfig({
         // 确保导航栏显示
         navbar: [
             {
+                text: '订阅',
+                link: '/subscribe.md',
+            },
+            {
                 text: '友情链接',
                 link: '/friends.md',
             },

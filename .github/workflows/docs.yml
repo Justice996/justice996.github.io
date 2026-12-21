@@ -6,6 +6,11 @@ on:
     branches: [main]
   # 手动触发部署
   workflow_dispatch:
+  # GitHub Actions 默认使用 UTC，00:00 对应北京时间 08:00。
+  schedule:
+    - cron: '0 0 * * *'
+
+concurrency: docs-deploy
 
 jobs:
   docs:
@@ -17,7 +22,20 @@ jobs:
           # “最近更新时间” 等 git 日志相关信息，需要拉取全部提交记录
           fetch-depth: 0
 
+      - name: Refresh RSS subscriptions
+        id: rss
+        run: |
+          previous="$RUNNER_TEMP/subscriptions.json"
+          if git cat-file -e origin/gh-pages:subscriptions.json 2>/dev/null; then
+            git show origin/gh-pages:subscriptions.json > "$previous"
+          fi
+          python3 scripts/update-subscriptions.py "$previous"
+          if [[ "$GITHUB_EVENT_NAME" == "schedule" ]] && cmp -s "$previous" docs/.vuepress/subscriptions.json; then
+            echo "unchanged=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Setup pnpm
+        if: steps.rss.outputs.unchanged != 'true'
         uses: pnpm/action-setup@v2
         with:
           # 选择要使用的 pnpm 版本
@@ -26,6 +44,7 @@ jobs:
           run_install: true
 
       - name: Setup Node.js
+        if: steps.rss.outputs.unchanged != 'true'
         uses: actions/setup-node@v3
         with:
           # 选择要使用的 node 版本
@@ -35,11 +54,15 @@ jobs:
 
       # 运行构建脚本
       - name: Build VuePress site
-        run: pnpm docs:build
+        if: steps.rss.outputs.unchanged != 'true'
+        run: |
+          pnpm docs:build
+          cp docs/.vuepress/subscriptions.json docs/.vuepress/dist/subscriptions.json
 
       # 查看 workflow 的文档来获取更多信息
       # @see https://github.com/crazy-max/ghaction-github-pages
       - name: Deploy to GitHub Pages
+        if: steps.rss.outputs.unchanged != 'true'
         uses: crazy-max/ghaction-github-pages@v2
         with:
           # 部署到 gh-pages 分支

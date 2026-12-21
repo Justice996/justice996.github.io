@@ -1,0 +1,39 @@
+[
+  {
+    "name": "阮一峰的网络日志",
+    "site": "https://www.ruanyifeng.com/blog/",
+    "feed": "https://feeds.feedburner.com/ruanyifeng",
+    "articles": [
+      {
+        "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+        "link": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+        "link": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+        "link": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+        "link": "https://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+        "date": "2026-11-27"
+      },
+      {
+        "title": "科技爱好者周刊（第 420 期）：最分心的一年",
+        "link": "https://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
+        "date": "2026-11-20"
+      },
+      {
+        "title": "科技爱好者周刊（第 419 期）：机房来了，写字楼走了",
+        "link": "https://www.ruanyifeng.com/blog/2026/11/weekly-issue-419.html",
+        "date": "2026-11-13"
+      }
+    ]
+  }
+]

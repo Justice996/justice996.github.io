@@ -43,6 +43,10 @@ export default defineUserConfig({
                 text: '今天吃什么',
                 link: '/howtoeat.md',
             },
+            {
+                text: '腹式呼吸',
+                link: '/breathing.md',
+            },
         ],
         // navbar:[],
         // 明确设置导航栏显示

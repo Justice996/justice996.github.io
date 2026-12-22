@@ -16,7 +16,7 @@ const selected = ref('')
 const sources = subscriptions.map(source => ({
   ...source,
   articles: source.articles.map((article: Article) => {
-    const issue = article.title.match(/^(.+?（第\s*\d+\s*期）)：(.+)$/)
+    const issue = article.title.match(/^(.+?（第\s*\d+\s*期）)\s*[:：]\s*(.+)$/)
     return { ...article, series: issue?.[1], title: issue?.[2] ?? article.title }
   }),
 }))

@@ -23,7 +23,7 @@ ARCHIVE = Path(__file__).resolve().parents[1] / ".cache/hn/en-zh.argosmodel"
 PREFIXES = {"Ask HN": "HN 提问", "Show HN": "HN 展示", "Tell HN": "HN 分享"}
 TERMS = re.compile(
     r"(?<![\w.])(?:GitHub Actions|Hacker News|Google Antigravity|Apple Container|"
-    r"Rust|Go|Git|Python|JavaScript|TypeScript|SQLite|Linux|Windows|macOS|iOS|"
+    r"Rust|Go|Git|Python|JavaScript|TypeScript|SQLite|Datasette|Linux|Windows|macOS|iOS|"
     r"Android|Apple|Meta|Google|Nvidia|OpenAI|Claude|Opus|Sonnet|[A-Z][A-Z0-9]{1,7})(?!\w)"
 )
 
@@ -52,7 +52,11 @@ def model_archive():
 
 def prepare(title):
     prefix, separator, body = title.partition(":")
-    if not separator or prefix not in PREFIXES:
+    if title.startswith("[Outliers] "):
+        prefix, body = "《Outliers》", title.removeprefix("[Outliers] ")
+    elif separator and prefix in PREFIXES:
+        prefix = PREFIXES[prefix] + " · "
+    else:
         body, prefix = title, ""
     terms = {}
 
@@ -64,10 +68,20 @@ def prepare(title):
     text = body.strip()
     if not re.search(r"X\d", text):
         text = TERMS.sub(protect, text)
-    return text, terms, PREFIXES.get(prefix, "")
+    return text, terms, prefix, body.strip()
 
 
 def translate_titles(titles):
+    translated = {}
+    for title in titles:
+        if title.startswith("Quoting "):
+            translated[title] = "引述 " + title.removeprefix("Quoting ")
+        elif re.fullmatch(r"[\w.-]+ v?\d+\.\d+[\w.-]*", title):
+            translated[title] = title + " 版"
+    titles = [title for title in titles if title not in translated]
+    if not titles:
+        return translated
+
     # 只有新标题需要加载模型。每条标题作为一句话，无需安装分句模型。
     import ctranslate2
     import sentencepiece
@@ -89,22 +103,16 @@ def translate_titles(titles):
             )
             return [tokenizer.decode(a.hypotheses[0]).replace("▁", " ").strip() for a in answers]
 
-        outputs = translate([text for text, _, _ in prepared])
-        translated = {}
-        for title, (text, terms, prefix), output in zip(titles, prepared, outputs):
+        outputs = translate([text for text, _, _, _ in prepared])
+        for title, (text, terms, prefix, original), output in zip(titles, prepared, outputs):
             if terms:
-                if re.fullmatch(r"X1 [vV]?\d+(?:\.\d+)+", text):
-                    output = text + " 版"
-                elif text == "X1":
+                if text == "X1":
                     output = text
                 if set(re.findall(r"X\d+", output)) == terms.keys():
                     output = re.sub(r"X\d+", lambda m: terms[m.group()], output)
                 else:
                     # 模型漏掉术语占位符时，直接翻译原句，避免发布未还原的标记。
-                    original = title.partition(":")[2].strip() if prefix else title
                     output = translate([original])[0]
-            if prefix:
-                output = f"{prefix} · {output}"
-            if output and output != title:
-                translated[title] = output
+            if output and prefix + output != title:
+                translated[title] = prefix + output
         return translated

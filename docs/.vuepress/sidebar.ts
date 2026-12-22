@@ -90,6 +90,10 @@ export const sidebar = [
                         children: [],
                     },
                     {
+                        text: '怎么查看本地代理转发后的实际地址？',
+                        link: '/skill/js/watchpoxy.md',
+                    },
+                    {
                         text: 'Vue 2 的 $forceUpdate',
                         link: '/skill/js/forceUpdate.md',
                         children: [],
@@ -253,6 +257,10 @@ export const sidebar = [
         collapsible: true,
         children: [
             {
+                text: '网络安全',
+                link: '/cyberSecurity/networkSecurity.md',
+            },
+            {
                 text: '红队',
                 collapsible: true,
                 children: [
@@ -269,6 +277,10 @@ export const sidebar = [
             {
                 text: '操作系统安全',
                 link: '/cyberSecurity/operatingSystemSecurity.md',
+            },
+            {
+                text: '身份验证绕过',
+                link: '/cyberSecurity/AuthenticationBypass.md',
             },
             {
                 text: 'Linux 基础知识（一）',
@@ -297,6 +309,10 @@ export const sidebar = [
             {
                 text: '被动侦察',
                 link: '/cyberSecurity/PassiveReconnaissance.md',
+            },
+            {
+                text: '子域枚举',
+                link: '/cyberSecurity/subdomainEnumeration.md',
             },
             {
                 text: '协议和服务器',
@@ -339,6 +355,14 @@ export const sidebar = [
             {
                 text: '寻找',
                 link: '/life/seek.md',
+            },
+            {
+                text: '论独立',
+                link: '/life/independent.md',
+            },
+            {
+                text: '一些好问题',
+                link: '/life/question.md',
             },
             {
                 text: '投喂流浪猫',
@@ -416,6 +440,10 @@ export const sidebar = [
                 link: '/read/readNote.md',
             },
             {
+                text: '《上瘾》读书笔记',
+                link: '/read/hooked.md',
+            },
+            {
                 text: '《硅谷钢铁侠：埃隆·马斯克的冒险人生》摘录',
                 link: '/read/ElonReeveMuskBiography.md',
             },
@@ -467,6 +495,10 @@ export const sidebar = [
     },
     {
         text: '树莓派', collapsible: true, children: [
+            {
+                text: '树莓派常用命令',
+                link: '/raspberry/command.md',
+            },
             {
                 text: '用树莓派点亮发光二极管',
                 link: '/raspberry/diode.md',

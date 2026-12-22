@@ -30,6 +30,9 @@ def check_feed(root):
         dates.append(parsedate_to_datetime(item.findtext("pubDate")).astimezone(timezone.utc))
     assert dates == sorted(dates, reverse=True)
     sitemap = (root / "sitemap.xml").read_text(encoding="utf-8")
+    assert "/skill/ai/ai.html" not in sitemap
+    assert not (root / "skill/ai/ai.html").exists()
+    assert not any((root / "assets").glob("Aspose.Words.128e7452-*.png"))
     for slug in ["archive", "thoughts", "years", "books", "projects", "index"]:
         html = (root / f"{slug}.html").read_text(encoding="utf-8")
         assert html.count('rel="canonical"') == 1

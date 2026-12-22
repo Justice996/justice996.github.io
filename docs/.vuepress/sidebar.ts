@@ -10,7 +10,7 @@ export const sidebar = [
                 link: '/skill/DataStructureAndalgorithm/README.md',
                 children: [
                     {
-                        text: '开始',
+                        text: '从数组到栈',
                         link: '/skill/DataStructureAndalgorithm/start.md',
                         children: [],
                     },
@@ -85,22 +85,26 @@ export const sidebar = [
                         link: '/skill/js/interview.md'
                     },
                     {
-                        text: '如何清除前端缓存',
+                        text: 'Vue 项目更新后的缓存问题',
                         link: '/skill/js/clean.md',
                         children: [],
                     },
                     {
-                        text: '$forceUpdate详解',
+                        text: 'Vue 2 的 $forceUpdate',
                         link: '/skill/js/forceUpdate.md',
                         children: [],
                     },
                     {
-                        text: 'js中的forEach可以改变原数组吗？',
+                        text: '在 forEach 中给 item 赋值，原数组会变吗？',
                         link: '/skill/js/aboutForEach.md',
                         children: [],
                     },
                     {
-                        text: 'Vue变量中以$或者_开头的变量无法访问',
+                        text: '用 JavaScript 理解面向切面编程（AOP）',
+                        link: '/skill/js/aop.md',
+                    },
+                    {
+                        text: '访问 Vue 2 中以 $ 或 _ 开头的属性',
                         link: '/skill/js/vueabout$.md',
                         children: [],
                     },
@@ -116,7 +120,7 @@ export const sidebar = [
                 link: '/skill/wecom/',
                 children: [
                     {
-                        text: '如何配置本地开发环境?',
+                        text: '如何配置企业微信本地开发环境？',
                         link: '/skill/wecom/configuration.md',
 
                     },
@@ -126,7 +130,7 @@ export const sidebar = [
                 text: '微信公众号开发',
                 children: [
                     {
-                        text: '扫二维码关注公众号并获取用户-逻辑?',
+                        text: '公众号扫码关注与用户信息获取',
                         link: '/skill/wechat/basic.md',
                     },
                 ],
@@ -136,17 +140,17 @@ export const sidebar = [
                 link: '/skill/php/',
                 children: [
                     {
-                        text: '关联表 一对多',
+                        text: 'Laravel 模型关联中的外键',
                         link: '/skill/php/search.md',
                         children: [],
                     },
                     {
-                        text: 'tp',
+                        text: '查看 ThinkPHP 版本',
                         link: '/skill/php/tp.md',
                         children: [],
                     },
                     {
-                        text: 'php基础',
+                        text: 'PHP 常用代码片段',
                         link: '/skill/php/basic.md',
                         children: [],
                     },
@@ -156,7 +160,7 @@ export const sidebar = [
                 text: 'Java',
                 children: [
                     {
-                        text: 'Java学习日志',
+                        text: 'Java 学习日志',
                         link: '/skill/java/javaLog.md',
                         children: [],
                     },
@@ -185,12 +189,12 @@ export const sidebar = [
                 text: 'git',
                 children: [
                     {
-                        text: 'git基本使用',
+                        text: 'Git 基本操作',
                         link: '/skill/git/gitBasic.md',
                         children: [],
                     },
                     {
-                        text: 'git配置代理',
+                        text: 'Git 代理设置与推送超时',
                         link: '/skill/git/gitUsePorxy.md',
                         children: [],
                     }
@@ -219,7 +223,7 @@ export const sidebar = [
       collapsible: true,
       children: [
           {
-              text:'Windows自带工具本地验证文件md5，sha256值',
+              text: '在 Windows 上校验文件的 MD5 和 SHA-256',
               link:'/windows/checkFIleIntegrity.md'
           },
       ]
@@ -229,7 +233,7 @@ export const sidebar = [
         collapsible: true,
         children: [
             {
-                text:'占坑',
+                text: '计算机基础学习提纲',
                 link:'/systemStructure/init.md'
             },
         ]
@@ -267,11 +271,11 @@ export const sidebar = [
                 link: '/cyberSecurity/operatingSystemSecurity.md',
             },
             {
-                text: 'Linux 基础知识第1部分',
+                text: 'Linux 基础知识（一）',
                 link: '/cyberSecurity/LinuxFundamentalsPart1.md',
             },
             {
-                text: 'Linux 基础知识第2部分',
+                text: 'Linux 基础知识（二）',
                 link: '/cyberSecurity/LinuxFundamentalsPart2.md',
             },
             {
@@ -279,15 +283,15 @@ export const sidebar = [
                 link: '/cyberSecurity/BurpSuite.md',
             },
             {
-                text: 'Nmap 基本使用',
+                text: 'Nmap 实时主机探测',
                 link: '/cyberSecurity/Nmap.md',
             },
             {
-                text: 'netCat基本使用',
+                text: 'Netcat 使用笔记',
                 link: '/cyberSecurity/netCat.md',
             },
             {
-                text: 'Hydra基本使用',
+                text: 'Hydra 学习笔记',
                 link: '/cyberSecurity/Hydra.md',
             },
             {
@@ -299,15 +303,15 @@ export const sidebar = [
                 link: '/cyberSecurity/ProtocolsAndServers.md',
             },
             {
-                text: 'Metasploit基本使用',
+                text: 'Metasploit 基本使用',
                 link: '/cyberSecurity/Metasploit.md',
             },
             {
-                text: 'webshell使用',
+                text: 'Web Shell',
                 link: '/cyberSecurity/webShell.md',
             },
             {
-                text: '如何研究问题?(Example Research Question)',
+                text: '如何研究一个问题？',
                 link: '/cyberSecurity/exampleResearchQuestion.md',
             },
         ]
@@ -323,7 +327,7 @@ export const sidebar = [
                 children: [],
             },
             {
-                text: '整了台ipad',
+                text: '整了台 iPad Pro',
                 link: '/life/ipad.md',
                 children: [],
             },
@@ -361,7 +365,7 @@ export const sidebar = [
                 link: '/life/catpoop.md',
             },
             {
-                text: '如何提高创造力?',
+                text: '如何提高创造力？',
                 link: '/life/HowToImproveCreativity.md',
             },
             {
@@ -373,12 +377,12 @@ export const sidebar = [
                 link: '/life/unemployment.md',
             },
             {
-                text: '关于自己面对新知识/技能的一些思考',
+                text: '学新东西时，我怎么总觉得自己做不到？',
                 link: '/life/thinkMyself.md',
             },
             // // twoTire.md
             {
-                text: '卡车后轴为什么有两个轮胎？',
+                text: '卡车的后轴为什么每侧有两个轮胎？',
                 link: '/life/twoTire.md',
             },
             // 字符串 - 页面文件路径
@@ -394,11 +398,11 @@ export const sidebar = [
                 link: '/english/howToRememberTheWords.md',
             },
             {
-                text: '单词表1',
+                text: '学习时遇到的英语单词',
                 link: '/english/list1.md',
             },
             {
-                text: '单词表2',
+                text: '总记不住的单词',
                 link: '/english/list2.md',
             }
         ]
@@ -412,33 +416,33 @@ export const sidebar = [
                 link: '/read/readNote.md',
             },
             {
-                text: '<<硅谷钢铁侠：埃隆·马斯克的冒险人生>>',
+                text: '《硅谷钢铁侠：埃隆·马斯克的冒险人生》摘录',
                 link: '/read/ElonReeveMuskBiography.md',
             },
             {
-                text: '<<世界尽头的咖啡馆>>',
+                text: '读《世界尽头的咖啡馆》有感',
                 link: '/read/TheCafeattheEndoftheWorld.md',
             },
             {
-                text: '<<生活的艺术家>>',
+                text: '《生活的艺术家》摘录',
                 link: '/read/artistsOfLife.md',
             },
             {
-                text: '<<计算机是怎样跑起来的>>',
+                text: '《计算机是如何跑起来的》里的石头剪刀布',
                 link: '/read/howComputersWork.md',
             },
             {
-                text: '<<傅雷家书>>节选',
+                text: '《傅雷家书》节选',
                 link: '/read/FuLeisletter.md',
             },
             {
-                text: '<<少有人走的路>>节选',
+                text: '《少有人走的路》读书笔记',
                 link: '/read/theRoadLessTraveled.md',
             },{
-                text: '<<情商:为什么情商比智商更重要>>节选',
+                text: '《情商：为什么情商比智商更重要》读书笔记',
                 link: '/read/EmotionalIIntelligence.md',
             },{
-                text: '<<人的自我寻求>>读书笔记',
+                text: '《人的自我寻求》读书笔记',
                 link: '/read/manself.md',
             },
 
@@ -464,11 +468,11 @@ export const sidebar = [
     {
         text: '树莓派', collapsible: true, children: [
             {
-                text: '树莓派控制二极管灯泡',
+                text: '用树莓派点亮发光二极管',
                 link: '/raspberry/diode.md',
             },
             {
-                text: '树莓派4B安装nodejs',
+                text: '在树莓派 4B 上安装 Node.js',
                 link: '/raspberry/installNodeJs.md',
             },
         ]
@@ -476,11 +480,11 @@ export const sidebar = [
     {
         text: '厨艺入门', collapsible: true, children: [
             {
-                text: '如何选择材料?',
+                text: '挑选食材的几个小窍门',
                 link: '/cookingSkills/basic.md',
             },
             {
-                text: '已经做过的菜',
+                text: '我做过的菜',
                 link: '/cookingSkills/menu.md',
             },
         ]

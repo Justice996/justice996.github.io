@@ -1,4 +1,11 @@
-### laravel框架关联表 一对多
+# Laravel 模型关联中的外键
+
+看关联关系时，我先看外键在哪张表里。
+
+- `hasOne` 和 `hasMany` 分别表示一对一和一对多。外键在关联模型对应的表里。
+- 从反方向看，使用 `belongsTo` 的一方持有外键。
+
+下面摘录的是 `hasOne` 的写法，关联表里的 `user_id` 对应当前模型的 `id`。
 
 ```php
 /*
@@ -12,5 +19,3 @@
     return $this->hasOne('Cshangdetail',  'user_id','id');
 }
 ```
-解读:has_one（或has_many）      user_id 和 前面 类名不一样，
-belongsto    user_id 和 前面 类名一样，

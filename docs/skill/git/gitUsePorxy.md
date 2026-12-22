@@ -1,24 +1,24 @@
-### 往githug提交代码，总是超时，可以配置代理
+# 向 GitHub 推送代码时总是超时怎么办？
 
-查看代理
+如果已经有可用的代理，可以检查 Git 的 HTTP 代理设置。下面的地址和端口是我当时用的，配置时要换成自己的。
 
-```bash
-   git config --global http.proxy
-   git config --global https.proxy
-```
-
-设置代理
+## 查看当前设置
 
 ```bash
-   git config --global http.proxy 127.0.0.1:10809
-   git config --global https.proxy 127.0.0.1:10809
+git config --global http.proxy
+git config --global https.proxy
 ```
 
-取消代理
+## 设置代理
 
 ```bash
-   git config --global --unset http.proxy
-   git config --global --unset https.proxy  
+git config --global http.proxy 127.0.0.1:10809
+git config --global https.proxy 127.0.0.1:10809
 ```
 
-需要自己有代理，然后才能配置。配置成功后就可以愉快的往github提交代码了！
+## 取消代理
+
+```bash
+git config --global --unset http.proxy
+git config --global --unset https.proxy
+```

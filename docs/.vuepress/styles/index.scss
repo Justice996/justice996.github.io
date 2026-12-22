@@ -91,3 +91,56 @@ html[data-theme="dark"] .theme-container .vp-navbar {
   white-space: pre-wrap;
   word-break: break-word;
 }
+
+/* 只调整文章页，沿用主题的正文宽度、字号和明暗配色。 */
+.vp-page .vp-page-title h1 {
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.vp-page [vp-content]:not(.custom) #markdown-content {
+  > p,
+  li,
+  blockquote p {
+    line-height: 1.85;
+    overflow-wrap: anywhere;
+  }
+
+  > p {
+    margin-block: 1em;
+    text-wrap: pretty;
+  }
+
+  :is(h2, h3, h4) {
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  li + li {
+    margin-block-start: 0.3em;
+  }
+
+  > blockquote {
+    padding: 0.65em 1em;
+    border-inline-start: 3px solid var(--vp-c-accent);
+    background: color-mix(in srgb, var(--vp-c-accent) 5%, transparent);
+    color: inherit;
+
+    > :first-child { margin-block-start: 0; }
+    > :last-child { margin-block-end: 0; }
+  }
+
+  td, th {
+    padding: 0.55em 0.8em;
+    line-height: 1.65;
+    vertical-align: top;
+  }
+
+  > p > img:only-child {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-inline: auto;
+  }
+}

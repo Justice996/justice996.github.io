@@ -1,6 +1,8 @@
-### Hydra 
-1. 是什么
-Hydra是一款密码破解工具，广泛用于暴力破解各种网络服务的登录密码。它能够尝试多种不同的用户名和密码组合来尝试登录到服务，如SSH、FTP、HTTP等，并可根据指定的字典文件或自定义的密码列表进行尝试。
+# Hydra 学习笔记
+
+1. 是什么？
+
+Hydra 是一款用于检查网络服务登录口令强度的工具。
 
 2. 常用参数
 
@@ -15,6 +17,4 @@ Hydra是一款密码破解工具，广泛用于暴力破解各种网络服务的
   
 3. 命令示例  
 `hydra -l username -P wordlist.txt server service`  
-`hydra -l lazie -P /usr/share/wordlists/rockyou.txt 10.10.246.233 imap` 
-
-
+`hydra -l lazie -P /usr/share/wordlists/rockyou.txt 10.10.246.233 imap`

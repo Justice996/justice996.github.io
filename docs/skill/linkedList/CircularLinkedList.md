@@ -1,5 +1,8 @@
-### 循环链表
-> 循环链表和链表之间唯一的区别在于，最后一个元素指向下一个元素的指针（tail.next）不是引用undefined，而是指向第一个元素（head）
+# 循环链表
+
+普通单向链表的尾节点没有后继节点。循环链表则把尾节点的 `next` 指向头节点 `head`。这样，沿着 `next` 走到末尾，下一步就会回到开头。
+
+## 用 JavaScript 实现循环链表
 
 ```javascript
  function defaultEquals(a,b){

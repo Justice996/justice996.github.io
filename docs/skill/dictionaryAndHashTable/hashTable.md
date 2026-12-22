@@ -1,8 +1,8 @@
-### 散列表
+# 散列表
 
-> 散列算法的作用是尽可能快地在数据结构中找到一个值。在之前的章节中，你已经知道如果要在数据结构中获得一个值（使用get方法），需要迭代整个数据结构来找到它。如果使用散列函数，就知道值的具体位置，因此能够快速检索到该值。散列函数的作用是给定一个键值，然后返回值在表中的地址
+想根据一个键找到对应的值，最直接的办法是逐项查找。散列表换了个思路，先用散列函数把键换算成表中的位置，再去相应的位置查找。
 
-
+## 用 JavaScript 实现散列表
 
 ```javascript
  function defaultToString(item) {
@@ -102,8 +102,11 @@
     hash.remove('Gandalf');
     console.log(hash.get('Gandalf'));// undefined
 ```
-有时候，一些键会有相同的散列值。不同的值在散列表中对应相同位置的时候，我们称其为冲突。  
-例如：  
+
+## 不同的键落在同一个位置怎么办？
+
+不同的键可能算出相同的散列值，这种情况就叫作**冲突**。先看一个例子。
+
 ```javascript
  const hash = new HashTable();
     hash.put('Ygritte', 'ygritte@email.com');
@@ -132,102 +135,112 @@
     console.log(hash.toString()); // 4=>[#Ygritte:ygritte@email.com],5=>[#Aethelwulf:aethelwulf@email.com],7=>[#Athelstan:athelstan@email.com],8=>[#Jasmine:jasmine@email.com],9=>[#Jake:jake@email.com],10=>[#Sargeras:sargeras@email.com]
 
 ```
-有两种方法可以解决这个冲突：  
 
- 方法一 分离链接
- >分离链接法包括为散列表的每一个位置创建一个链表并将元素存储在里面。它是解决冲突的最简单的方法，但是在HashTable实例之外还需要额外的存储空间。
+解决冲突的常见办法有两种。
+
+### 方法一：分离链接
+
+给表中需要存放元素的位置配一条链表。多个键落在同一位置时，就把这些键值对放进同一条链表。查找时，先定位到这条链表，再沿着它找对应的键。
+
+这种做法比较直观，代价是需要额外的空间存放链表。
+
 ```javascript
-    // 声明HashTableSeparateChaining的基本结构
-    class HashTableSeparateChaining{
-        constructor(toStrFn = defaultToString){
-          this.toStrFn = toStrFn;
-          this.table = {};
-        }
-        loseloseHash(key){
-            // 检验key是否是一个数。如果是，直接将其返回
-          if(typeof key === 'number'){
-            return key
-          }
-
-          //给定一个key参数，我们就能根据组成key的每个字符的ASCII码值的和得到一个数。
-          // 将key转换为一个字符串
-          const tableKey = this.toStrFn(key);
-          let hash = 0; //存储这个总和
-          // 遍历key并将从ASCII表中查到的每个字符对应的ASCII值加到hash变量中
-          for (let i = 0; i < tableKey.length; i++) {
-            // String 的 charCodeAt() 方法返回一个整数，表示给定索引处的 UTF-16 码元，其值介于 0 和 65535 之间
-            hash += tableKey.charCodeAt(i);
-          }
-          // 返回hash值。为了得到比较小的数值，我们会使用hash值和一个任意数做除法的余数（%）
-          // 这可以规避操作数超过数值变量最大表示范围的风险。
-          return hash %37;
-        }
-        hashCode(key){
-            return this.loseloseHash(key);
-        }
-        //实现put 向散列表增加一个新的项(也能更新散列表)
-        put(key,value){
-          if(key !==null && value != null){
-            const position = this.hsaCode(key);
-            // 验证要加入新元素的位置是否已经被占据
-            if(this.table[position] == null){
-                // 如果是第一次向该位置加入元素，在该位置上初始化一个LinkedList类的实例
-                this.table[position] = new LinkList();
-            }
-            // 向LinkedList实例中添加一个ValuePair实例
-            this.table[position].push(new ValuePair(key, value));
-            return true;
-          }
-          return false;
-        }
-        // 返回根据键值检索到的
-        get(key){
-          const position = this.hashCode(key);
-          // 在position位置检索linkedList
-          const linkedList = this.table[position];
-          // 检验是否存在linkedList实例
-          if(linkedList !=null && !linkedList.isEmpty()){
-            // 获取链表表头的引用
-            let current = linkedList.getHead();
-            // 迭代这个链表来寻找我们需要的元素
-            while (current != null){
-                // 通过current.element.key来获得Node链表的key属性，并通过比较它来确定它是否就是我们要找的键
-                if(current.element.key === key){
-                    //  如果key值相同，就返回Node的值
-                    return current.element.value;
-                }
-                // 如果不相同，就继续迭代链表，访问下一个节点
-                current = current.next;
-            }
-          }
-          // 如果没有返回undefined
-          return undefined;
-        }
-        // 根据键值从散列表中移除值
-        remove(key){
-            const position = this.hashCode(key);
-            const linkedList = this.table[position];
-            if(linkedList != null && !linkedList.isEmpty()){
-              let current = linkedList.getHead();
-              while(current !=null){
-                if(current.element.key === key){
-                    linkedList.remove(current.element);
-                    // 如果链表为空了（链表中不再有任何元素了），就使用delete运算符将散列表的该位置删除，这样搜索一个元素的时候，就可以跳过这个位置了
-                    if(linkedList.isEmpty()){
-                        delete this.table[position];
-                    }
-                    return true;
-                }
-                current = current.next;
-              }
-            }
-            return false;
-        }
-        
+// 声明HashTableSeparateChaining的基本结构
+class HashTableSeparateChaining{
+    constructor(toStrFn = defaultToString){
+      this.toStrFn = toStrFn;
+      this.table = {};
     }
+    loseloseHash(key){
+        // 检验key是否是一个数。如果是，直接将其返回
+      if(typeof key === 'number'){
+        return key
+      }
+
+      //给定一个key参数，我们就能根据组成key的每个字符的ASCII码值的和得到一个数。
+      // 将key转换为一个字符串
+      const tableKey = this.toStrFn(key);
+      let hash = 0; //存储这个总和
+      // 遍历key并将从ASCII表中查到的每个字符对应的ASCII值加到hash变量中
+      for (let i = 0; i < tableKey.length; i++) {
+        // String 的 charCodeAt() 方法返回一个整数，表示给定索引处的 UTF-16 码元，其值介于 0 和 65535 之间
+        hash += tableKey.charCodeAt(i);
+      }
+      // 返回hash值。为了得到比较小的数值，我们会使用hash值和一个任意数做除法的余数（%）
+      // 这可以规避操作数超过数值变量最大表示范围的风险。
+      return hash %37;
+    }
+    hashCode(key){
+        return this.loseloseHash(key);
+    }
+    //实现put 向散列表增加一个新的项(也能更新散列表)
+    put(key,value){
+      if(key !==null && value != null){
+        const position = this.hsaCode(key);
+        // 验证要加入新元素的位置是否已经被占据
+        if(this.table[position] == null){
+            // 如果是第一次向该位置加入元素，在该位置上初始化一个LinkedList类的实例
+            this.table[position] = new LinkList();
+        }
+        // 向LinkedList实例中添加一个ValuePair实例
+        this.table[position].push(new ValuePair(key, value));
+        return true;
+      }
+      return false;
+    }
+    // 返回根据键值检索到的
+    get(key){
+      const position = this.hashCode(key);
+      // 在position位置检索linkedList
+      const linkedList = this.table[position];
+      // 检验是否存在linkedList实例
+      if(linkedList !=null && !linkedList.isEmpty()){
+        // 获取链表表头的引用
+        let current = linkedList.getHead();
+        // 迭代这个链表来寻找我们需要的元素
+        while (current != null){
+            // 通过current.element.key来获得Node链表的key属性，并通过比较它来确定它是否就是我们要找的键
+            if(current.element.key === key){
+                //  如果key值相同，就返回Node的值
+                return current.element.value;
+            }
+            // 如果不相同，就继续迭代链表，访问下一个节点
+            current = current.next;
+        }
+      }
+      // 如果没有返回undefined
+      return undefined;
+    }
+    // 根据键值从散列表中移除值
+    remove(key){
+        const position = this.hashCode(key);
+        const linkedList = this.table[position];
+        if(linkedList != null && !linkedList.isEmpty()){
+          let current = linkedList.getHead();
+          while(current !=null){
+            if(current.element.key === key){
+                linkedList.remove(current.element);
+                // 如果链表为空了（链表中不再有任何元素了），就使用delete运算符将散列表的该位置删除，这样搜索一个元素的时候，就可以跳过这个位置了
+                if(linkedList.isEmpty()){
+                    delete this.table[position];
+                }
+                return true;
+            }
+            current = current.next;
+          }
+        }
+        return false;
+    }
+
+}
 ```
-方法二：线性探查
->之所以称作线性，是因为它处理冲突的方法是将元素直接存储到表中，而不是在单独的数据结构中。当想向表中某个位置添加一个新元素的时候，如果索引为position的位置已经被占据了，就尝试position+1的位置。如果position+1的位置也被占据了，就尝试position+2的位置，以此类推，直到在散列表中找到一个空闲的位置。想象一下，有一个已经包含一些元素的散列表，我们想要添加一个新的键和值。我们计算这个新键的hash，并检查散列表中对应的位置是否被占据。如果没有，我们就将该值添加到正确的位置。如果被占据了，我们就迭代散列表，直到找到一个空闲的位置。
+
+### 方法二：线性探查
+
+线性探查把元素直接放在表里。假设计算得到的位置是 `position`，如果这个位置已被占用，就依次查看 `position + 1`、`position + 2`，直到找到空位。
+
+每次向后移动一个位置，这就是“线性”的含义。
+
 ```javascript
 // 方法二 线性探查
     class HashTableLinearProbing{
@@ -356,16 +369,18 @@
     
 ```
 
-我们也可以通过修改不同的散列函数来降低散列值重复的可能，例如另一个可以实现的、比lose lose更好的散列函数是djb2。
->注: 一个表现良好的散列函数是由几个方面构成的：插入和检索元素的时间（即性能），以及较低的冲突可能性。
+## 换一个散列函数
+
+选散列函数时，既要考虑计算速度，也要看不同的键是否容易挤到同一个位置。除了前面的 lose-lose，还可以试试下面的 djb2。
+
 ```javascript
-    // 一个更好的散列函数
-    function djb2HashCode(key){
-      const tableKey = toStrFn(key); //将键转化为字符串之后
-      let hash = 5381; // djb2HashCode方法包括初始化一个hash变量并赋值为一个质数（行{2}——大多数实现都使用5381）
-      for(let i=0;i<tableKey.length;i++){ //迭代参数key
-        hash = (hash * 33)+tableKey.charCodeAt(i); //将hash与33相乘 并和当前迭代到的字符的ASCII码值相加。
-      }
-      return hash % 1013; // 将使用相加的和与另一个随机质数相除的余数
-    }
+// 一个更好的散列函数
+function djb2HashCode(key){
+  const tableKey = toStrFn(key); //将键转化为字符串之后
+  let hash = 5381; // djb2HashCode方法包括初始化一个hash变量并赋值为一个质数（行{2}——大多数实现都使用5381）
+  for(let i=0;i<tableKey.length;i++){ //迭代参数key
+    hash = (hash * 33)+tableKey.charCodeAt(i); //将hash与33相乘 并和当前迭代到的字符的ASCII码值相加。
+  }
+  return hash % 1013; // 将使用相加的和与另一个随机质数相除的余数
+}
 ```

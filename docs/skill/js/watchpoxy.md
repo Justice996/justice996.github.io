@@ -1,9 +1,10 @@
------
+# 怎么查看本地代理转发后的实际地址？
 
------
+## Vite：在终端查看
 
-vite查看本地代理的实际地址，主要关注configure参数
-```javascript  
+重点看 `configure`。代理发出请求时，下面的代码会把请求方法、原始路径和转发后的地址一起打印出来。
+
+```javascript
   proxy: {
         '/aaa': {
           target: '',
@@ -21,7 +22,10 @@ vite查看本地代理的实际地址，主要关注configure参数
       },
 ```
 
-webpack中,这样会写入到请求头，在浏览器控制台响应头中可以看到x-real-url1参数
+## webpack：在浏览器里查看
+
+这段配置把转发后的地址写进了**响应头**。打开浏览器开发者工具，在“网络”面板选中对应的请求，查看响应头里的 `x-real-url1`。
+
 ```javascript
 "/xx": {
             target: 'http://xxx.xxx.xx.xx:xx',

@@ -1,10 +1,25 @@
 ---
-title: 树莓派4B安装nodejs
+title: 在树莓派 4B 上安装 Node.js
 ---
-1. `curl -sL https://deb.nodesource.com/setup_10.x | sudo bash -`   # 10.x是版本号可以改成你想安装的
-2. `sudo apt install nodejs`
-3. `nodejs` -v  # 大坑我安装的是20版本的node不知道为什么使用node不能运行 要使用nodejs
-4. npm如果找不到可以执行
- `which npm`  我获取到的路径是`/usr/bin/npm` 
- 获取到路径后 执行 alias npm='/usr/bin/npm'  
- 之后用npm就可以运行了
+
+## 安装和检查版本
+
+下面是当时的安装记录。命令里的 `10.x` 是示例版本，我实际装的是 Node.js 20。
+
+```bash
+curl -sL https://deb.nodesource.com/setup_10.x | sudo bash -
+sudo apt install nodejs
+nodejs -v
+```
+
+这里有个坑。我当时用 `node` 启动不了，换成 `nodejs` 才能跑起来，原因还没弄清楚。
+
+## 找不到 npm 怎么办？
+
+先用 `which npm` 查看可执行文件的路径。我这台树莓派上返回的是 `/usr/bin/npm`，于是给它设了个别名。
+
+```bash
+alias npm='/usr/bin/npm'
+```
+
+这样就能在当前终端里使用 `npm` 了。

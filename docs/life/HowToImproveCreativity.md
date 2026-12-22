@@ -1,108 +1,123 @@
-### 如何提高创造力?
-### How to improve creativity?
+# 如何提高创造力？
 
-1. 不要模仿别人,找到适合自己的方法
-2. 遵循"创造者的时间表",创造者需要整块时间来专注工作
-3. 别轻易否定各种稀奇古怪的灵感，对这些灵感要加以记录和扩展
+有三个想法，我想先记下来。
 
------
+1. 与其照搬别人的做法，不如找到适合自己的方法。
+2. 给自己留出整块时间，照着“创造者的时间表”安排工作。
+3. 碰到稀奇古怪的念头，别急着否定。先记下来，再顺着它往下想。
 
-1. 感知
-2. 赋予=感受=>思考=>行动
-3. 信念
+另外几个关键词也记在这里，留着以后琢磨。
 
------
+- 感知
+- 赋予 → 感受 → 思考 → 行动
+- 信念
 
+## 十二个练习
 
-Improving creativity can be a rewarding and transformative process. Here are several strategies that can help enhance your creativity:
+### 1. 保持好奇
 
-1. Embrace Curiosity
-   Ask Questions: Cultivate a habit of asking questions about everything around you. This can lead to new insights and perspectives.
-   Explore New Interests: Take up new hobbies or subjects that are outside your usual areas of interest.
-2. Cultivate a Creative Environment
-   Create a Stimulating Space: Surround yourself with things that inspire you, such as art, music, or books.
-   Change Your Environment: Sometimes a new setting can spark new ideas. Try working in different locations.
-3. Engage in Creative Activities
-   Daily Creative Practice: Dedicate time each day to a creative activity, whether it's writing, drawing, or playing music.
-   Mind Mapping: Use mind maps to visualize and organize your ideas.
-4. Break Routine
-   Change Your Routine: Alter your daily routine to break out of habitual thinking patterns.
-   Travel: Visiting new places and experiencing different cultures can provide fresh perspectives.
-5. Collaborate and Network
-   Brainstorm with Others: Collaborate with people who have different viewpoints and skills.
-   Join Creative Communities: Engage with communities or groups that focus on creative endeavors.
-6. Practice Mindfulness and Reflection
-   Meditation: Practice mindfulness or meditation to clear your mind and improve focus.
-   Reflect on Experiences: Regularly reflect on your experiences and what you’ve learned.
-7. Embrace Failure and Take Risks
-   Experiment: Don’t be afraid to try new things, even if they might fail.
-   Learn from Mistakes: View failures as learning opportunities.
-8. Limit Distractions
-   Minimize Interruptions: Create a focused environment by limiting distractions like social media and unnecessary notifications.
-   Deep Work: Allocate blocks of time for uninterrupted, deep work on creative projects.
-9. Engage in Physical Activity
-   Exercise: Regular physical activity can boost creative thinking and problem-solving abilities.
-   Nature Walks: Spend time in nature to refresh your mind and gain inspiration.
-10. Read and Absorb Diverse Content
-    Read Widely: Read books, articles, and journals across a wide range of subjects.
-    Consume Art and Media: Watch films, visit art galleries, and listen to different genres of music.
-11. Use Creative Tools and Techniques
-    Creative Writing Prompts: Use prompts to kickstart your writing.
-    Random Word Association: Use random words to generate new ideas and connections.
-12. Set Constraints
-    Limit Resources: Sometimes, having fewer resources can force you to be more creative with what you have.
-    Time Constraints: Set time limits to push yourself to generate ideas quickly.
-    By integrating these strategies into your daily life, you can enhance your creativity and foster a more innovative mindset.
+看到身边的事，多问一句“为什么”。也可以试试平时接触不到的爱好，或学一门陌生的课。
 
+*Embrace Curiosity*
 
-提升创造力可以是一个有益且具有变革性的过程。以下是一些可以帮助增强创造力的策略：
+- Cultivate a habit of asking questions about everything around you. This can lead to new insights and perspectives.
+- Take up new hobbies or subjects that are outside your usual areas of interest.
 
-1. **拥抱好奇心**
-    - **提问**：养成对周围一切事物提问的习惯，这可以带来新的见解和观点。
-    - **探索新兴趣**：尝试新的爱好或超出你通常兴趣领域的学科。
+### 2. 换个环境
 
-2. **培养创意环境**
-    - **创建刺激空间**：用激发灵感的东西环绕自己，如艺术、音乐或书籍。
-    - **改变环境**：有时新的环境可以激发新的想法，尝试在不同的地方工作。
+把喜欢的画、唱片或书放在手边。想法卡住的时候，试试换个地方工作。
 
-3. **参与创意活动**
-    - **每日创意练习**：每天花时间进行创意活动，无论是写作、绘画还是演奏音乐。
-    - **思维导图**：使用思维导图来可视化和组织你的想法。
+*Cultivate a Creative Environment*
 
-4. **打破常规**
-    - **改变日常**：改变你的日常惯例，以打破习惯性思维模式。
-    - **旅行**：访问新地方和体验不同文化可以提供新的视角。
+- Surround yourself with things that inspire you, such as art, music, or books.
+- Sometimes a new setting can spark new ideas. Try working in different locations.
 
-5. **合作与社交**
-    - **与他人头脑风暴**：与具有不同观点和技能的人合作。
-    - **加入创意社区**：参与专注于创意事业的社区或团体。
+### 3. 每天做点创作
 
-6. **练习正念和反思**
-    - **冥想**：练习正念或冥想以清除思绪并提高专注力。
-    - **反思经验**：定期反思你的经验和所学到的东西。
+每天留点时间写字、画画或演奏音乐。脑子里的想法太散，就画张思维导图，把它们连起来。
 
-7. **拥抱失败和冒险**
-    - **实验**：不要害怕尝试新事物，即使它们可能失败。
-    - **从错误中学习**：将失败视为学习的机会。
+*Engage in Creative Activities*
 
-8. **限制干扰**
-    - **最小化干扰**：通过限制社交媒体和不必要的通知来创造一个专注的环境。
-    - **深度工作**：为不受干扰的深度工作分配时间，用于创意项目。
+- Dedicate time each day to a creative activity, whether it's writing, drawing, or playing music.
+- Use mind maps to visualize and organize your ideas.
 
-9. **进行身体活动**
-    - **锻炼**：定期的身体活动可以提升创意思维和解决问题的能力。
-    - **自然散步**：花时间在大自然中，刷新思维并获得灵感。
+### 4. 打破惯例
 
-10. **阅读和吸收多样内容**
-    - **广泛阅读**：阅读各种主题的书籍、文章和期刊。
-    - **消费艺术和媒体**：观看电影，参观艺术画廊，聆听不同类型的音乐。
+试着改变一项日常习惯。去陌生的地方走走，看看别人怎么生活。
 
-11. **使用创意工具和技术**
-    - **创意写作提示**：使用提示来启动写作。
-    - **随机词关联**：使用随机词语生成新想法和联系。
+*Break Routine*
 
-12. **设置限制**
-    - **限制资源**：有时，资源越少，越能迫使你用现有资源更具创造性。
-    - **时间限制**：设定时间限制，推动自己快速产生想法。
+- Alter your daily routine to break out of habitual thinking patterns.
+- Visiting new places and experiencing different cultures can provide fresh perspectives.
 
-通过将这些策略融入你的日常生活，你可以增强创造力，培养更加创新的思维方式。
+### 5. 和别人一起想
+
+找观点、特长跟自己不同的人一起讨论，也可以加入感兴趣的创作小组。
+
+*Collaborate and Network*
+
+- Collaborate with people who have different viewpoints and skills.
+- Engage with communities or groups that focus on creative endeavors.
+
+### 6. 给自己留点时间回想
+
+可以通过冥想或正念练习集中注意力。过一段时间，回头看看最近的经历，想想自己从中学到了什么。
+
+*Practice Mindfulness and Reflection*
+
+- Practice mindfulness or meditation to clear your mind and improve focus.
+- Regularly reflect on your experiences and what you’ve learned.
+
+### 7. 允许自己试错
+
+想做的事，哪怕可能失败，也先试一试。出了错，就看看下一次能改什么。
+
+*Embrace Failure and Take Risks*
+
+- Don’t be afraid to try new things, even if they might fail.
+- View failures as learning opportunities.
+
+### 8. 减少打扰
+
+关掉不必要的通知，暂时放下社交媒体，留一整段时间专心做手头的事。
+
+*Limit Distractions*
+
+- Create a focused environment by limiting distractions like social media and unnecessary notifications.
+- Allocate blocks of time for uninterrupted, deep work on creative projects.
+
+### 9. 动一动
+
+规律运动。也可以去户外散步，换换脑子，留意沿途有什么让自己感兴趣的东西。
+
+*Engage in Physical Activity*
+
+- Regular physical activity can boost creative thinking and problem-solving abilities.
+- Spend time in nature to refresh your mind and gain inspiration.
+
+### 10. 读得杂一点
+
+读不同领域的书、文章和期刊。也去看看电影、逛逛画展，听听平时很少听的音乐。
+
+*Read and Absorb Diverse Content*
+
+- Read books, articles, and journals across a wide range of subjects.
+- Watch films, visit art galleries, and listen to different genres of music.
+
+### 11. 给自己一个开头
+
+试着从一句写作提示开始，或随机挑几个词，看看它们之间能有什么联系。
+
+*Use Creative Tools and Techniques*
+
+- Use prompts to kickstart your writing.
+- Use random words to generate new ideas and connections.
+
+### 12. 给创作加点限制
+
+规定只能用手头的材料，或限定完成时间。选择少了，有时反倒更容易想出新办法。
+
+*Set Constraints*
+
+- Sometimes, having fewer resources can force you to be more creative with what you have.
+- Set time limits to push yourself to generate ideas quickly.

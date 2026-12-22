@@ -1,34 +1,25 @@
-##  做微信公众号 ，扫二维码关注公众号并获取用户-逻辑
->扫二维码关注公众号并获取用户-逻辑：<http://www.demodashi.com/demo/16402.html> <br/>
-微信扫码登录能用代码  <https://www.cnblogs.com/10zhan/p/17081299.html><br/>
-关注取消事件回调位置 <https://blog.csdn.net/shenshao_8/article/details/127407075><br/>
-提交基础信息，就会当场样子接口<https://www.freesion.com/article/63071075721/><br/>
-要提前写完验证代码<https://www.cnblogs.com/txw1958/p/weixin-qrcode-with-parameters.html><br/>
-回调细节-<https://www.likecs.com/show-200165.html><br/>
-Token验证例子微信扫码<http://demo.616zf.com/api/wx/valid>
----
+# 微信公众号扫码关注与用户信息获取
 
-准备工作<br/>
-准备公众号及配置<br/>
-本文用测试公众号进行配置举例子
+用测试公众号做这个例子时，我主要想弄清楚一件事：用户扫完二维码，服务端是怎么收到消息的？
 
----
+## 准备工作
 
->接口文档
-获取access_token
-文档：获取access_token
-生成临时带参二维码
-临时带参二维码方式进行生成二维码，再采用微信事件回调进行用户信息获取。
-带参二维码生成文档：生成带参二维码
-用户事件回调
-用户在进行扫码或其他事件，微信会进行事件回调。
-微信事件回调文档：微信事件回调
-获取用户详细信息
-获取用户详细信息：获取用户详细信息
-程序目录
-![44ae262d901fe79a8ef90a0f96fa21c](https://cdn.jsdelivr.net/gh/Justice996/picx-images-hosting@master/44ae262d901fe79a8ef90a0f96fa21c.35dqrj1q0ew0.webp)
-![636440686be7d9d63bd5ec76a8645a4](https://cdn.jsdelivr.net/gh/Justice996/picx-images-hosting@master/636440686be7d9d63bd5ec76a8645a4.6n1dk9el5bc0.webp)
----
+先准备测试公众号，写好接口验证逻辑，再提交接口配置信息。提交时，微信就会请求配置好的地址进行验证。
+
+![微信公众号测试号的接口配置页面](https://cdn.jsdelivr.net/gh/Justice996/picx-images-hosting@master/44ae262d901fe79a8ef90a0f96fa21c.35dqrj1q0ew0.webp)
+
+## 从生成二维码到接收回调
+
+1. 获取调用接口所需的 `access_token`。
+2. 生成带参数的临时二维码。
+3. 用户扫码或关注公众号后，服务端接收相应的事件回调。
+4. 根据回调中的用户标识，获取接口允许返回的用户信息。
+
+## 程序目录
+
+![处理微信回调的控制器、模板和日志文件位置](https://cdn.jsdelivr.net/gh/Justice996/picx-images-hosting@master/636440686be7d9d63bd5ec76a8645a4.6n1dk9el5bc0.webp)
+
+## PHP 代码记录
 
 ```php
 获取access_token
@@ -249,3 +240,13 @@ $resultStr = $this->responseText($object, $contentStr);
 return $resultStr;
 }
 ```
+
+## 参考资料
+
+- [扫码关注公众号与获取用户信息](http://www.demodashi.com/demo/16402.html)
+- [微信扫码登录示例](https://www.cnblogs.com/10zhan/p/17081299.html)
+- [关注和取消关注的事件回调](https://blog.csdn.net/shenshao_8/article/details/127407075)
+- [公众号接口配置与验证](https://www.freesion.com/article/63071075721/)
+- [生成带参数的二维码](https://www.cnblogs.com/txw1958/p/weixin-qrcode-with-parameters.html)
+- [事件回调的处理细节](https://www.likecs.com/show-200165.html)
+- [Token 验证示例](http://demo.616zf.com/api/wx/valid)

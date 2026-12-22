@@ -1,9 +1,8 @@
-### vue中变量名不能以 ```_```、```$``` 符开头
+# Vue 2 中以 _ 或 $ 开头的属性怎么访问？
 
-文档中有介绍
->  以 _ 或 $ 开头的 property 不会被 Vue 实例代理，因为它们可能和 Vue 内置的 property、API 方法冲突。你可以使用例如 vm.$data._property 的方式访问这些 property。  
+在 `data` 里定义的属性，如果名称以 `_` 或 `$` 开头，Vue 不会把它直接代理到实例上，以免和内置属性或 API 冲突。
 
-如果想要使用需要用```$data.xxx```,xxx是变量名。
+比如，属性名为 `_property` 时，可以通过 `vm.$data._property` 访问。下面的例子里，模板和方法都通过 `$data` 读写 `$test`。
 
 ```
 <div id="app">

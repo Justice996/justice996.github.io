@@ -1,28 +1,28 @@
-## php基础
+# PHP 常用代码片段
 
-php输出主机名
+## 获取主机名
+
 ```php
 <?php
 // 获取并输出主机名
 $hostname = php_uname('n');
 echo "Hostname: $hostname";
 ?>
- ```  
+```
 
- 
-获取代码执行时间:<br>
->$stime=microtime(true);<br>
-中间是代码运行逻辑<br>
-$etime=microtime(true);//获取程序执行结束的时间<br>
-$total=$etime-$stime;  //计算差值
-echo "<br />当前页面执行时间为：{$total} 秒";<br>
-可以用于调试性能
+## 计算代码执行时间
 
- ---
+调试性能时，可以分别记录一段代码开始和结束的时间，再计算两者的差值。
 
-php调用接口 
-  <https://blog.xiaohuwei.cn/amp/279.html>
-  <https://www.jb51.net/article/72552.htm>
+```php
+$stime=microtime(true);
+// 在这里放入要计时的代码
+$etime=microtime(true);
+$total=$etime-$stime;
+echo "<br />当前页面执行时间为：{$total} 秒";
+```
+
+## 用 cURL 调用接口
 
 ```php
 $url = "http://www.php100.com/logo.gif";
@@ -33,46 +33,43 @@ curl_setopt ($ch, CURLOPT_CONNECTTIMEOUT,10);
 $img = curl_exec($ch);
 ```
 
----
+- [PHP 调用接口示例（一）](https://blog.xiaohuwei.cn/amp/279.html)
+- [PHP 调用接口示例（二）](https://www.jb51.net/article/72552.htm)
 
-php 获取今日、昨日、上周、本月的起始时间戳和结束时间戳的方法
-<https://www.cnblogs.com/rainblack/p/4924581.html>
+## 获取时间戳
 
----
-32位随机字符串
+[今天、昨天、上周和本月的起止时间戳](https://www.cnblogs.com/rainblack/p/4924581.html)
+
+## 生成 32 位字符串
 
 ```php
 $token=md5(time().mt_rand(0,1000));
 ```
----
-php 获取客户访问接口ip
+
+## 获取客户端 IP 地址
+
 ```php
 $ip=get_client_ip();
 ```
 
----
+## 判断请求使用的是 HTTP 还是 HTTPS
 
-判断 PHP 接口当前域名是http还是https
 ```php
 $http_type = ((isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on') || (isset($_SERVER['HTTP_X_FORWARDED_PROTO']) 
 && $_SERVER['HTTP_X_FORWARDED_PROTO'] == 'https')) ? 'https://' : 'http://';
 halt($http);
 ```
 
----
+## 获取新增记录的 ID
 
-php 获取今日、昨日、上周、本月的起始时间戳和结束时间戳的方法
-<https://www.cnblogs.com/rainblack/p/4924581.html>
-
----
-新增id获取
 ```php
 Db::name('user')->insert($data);
 $userId = Db::name('user')->getLastInsID();
 ```
 
----
-fastadmin 页面访问思路:
-控制器的if ($this->request->isAjax()) {}
-外边代码
-->js->view->控制器if ($this->request->isAjax()) {}里边代码->view
+## FastAdmin 页面访问流程
+
+1. 控制器先执行 `if ($this->request->isAjax())` 分支之外的代码。
+2. 页面加载 JavaScript，渲染视图。
+3. 前端发起 Ajax 请求，控制器执行对应分支里的代码。
+4. 页面根据返回的数据更新视图。

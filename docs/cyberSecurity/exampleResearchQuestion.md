@@ -1,11 +1,13 @@
-###  如何研究问题?(Example Research Question)
+# 如何研究一个问题？
 
-Notice the methodology here. We started with nothing, but gradually built up a picture of what we needed to do. We had a question (How can I extract data from this image). We searched for an answer to that question, then continued to query each of the answers we were given until we had a full understanding of the topic. This is a really good way to conduct research: Start with a question; get an initial understanding of the topic; then look into more advanced aspects as needed.
+拿「怎样从这张图片里提取数据」这个问题来说，一开始，我们甚至不知道该从哪儿下手。查到第一个答案后，再顺着里面没看懂的地方继续问，才慢慢弄清楚整件事。
 
-注意这里的方法论。我们从零开始，逐渐建立起我们需要做的事情的全貌。我们有一个问题（我如何从这张图片中提取数据）。我们搜索了这个问题的答案，然后继续查询我们得到的每一个答案，直到对这个主题有了完全的理解。这是进行研究的一种非常好的方式：从一个问题开始；获得对主题的初步理解；然后根据需要深入研究更高级的方面。
+## 具体怎么做
 
+1. 把想弄明白的事写成一个具体的问题。
+2. 带着问题去查资料，先对整个主题有个大致的了解。
+3. 读一遍找到的答案。还有哪里不懂？把它变成下一个问题，按需往下查。
 
+## 英文原文（Example Research Question）
 
-1. 你有一个问题
-2. 搜索问题的答案
-3. 查看得到的答案，然后去理解答案，直到对这个问题有了完全的理解
+> Notice the methodology here. We started with nothing, but gradually built up a picture of what we needed to do. We had a question (How can I extract data from this image). We searched for an answer to that question, then continued to query each of the answers we were given until we had a full understanding of the topic. This is a really good way to conduct research: Start with a question; get an initial understanding of the topic; then look into more advanced aspects as needed.

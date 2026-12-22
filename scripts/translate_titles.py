@@ -1,6 +1,7 @@
 """用 Argos 的 OPUS-MT 英中模型在本地批量翻译 RSS 标题。"""
 import hashlib
 import re
+from http.client import HTTPException
 from pathlib import Path
 from shutil import copyfileobj
 from tempfile import TemporaryDirectory
@@ -12,6 +13,11 @@ from zipfile import ZipFile
 # https://github.com/argosopentech/argospm-index
 MODEL = "translate-en_zh-1_9"
 MODEL_SHA256 = "433e7c4f034d87fbe2353161e05f18646d7999452f801a4e1f0378522b9850ab"
+MODEL_URLS = (
+    f"https://argos-net.com/v1/{MODEL}.argosmodel",
+    "https://huggingface.co/TiberiuCristianLeon/Argostranslate/resolve/"
+    f"87d203bb2f327468181aded3cfe89b2c57c5df70/{MODEL}.argosmodel",
+)
 ARCHIVE = Path(__file__).resolve().parents[1] / ".cache/hn/en-zh.argosmodel"
 
 PREFIXES = {"Ask HN": "HN 提问", "Show HN": "HN 展示", "Tell HN": "HN 分享"}
@@ -31,13 +37,17 @@ def model_archive():
         return ARCHIVE
     ARCHIVE.parent.mkdir(parents=True, exist_ok=True)
     part = ARCHIVE.with_suffix(".part")
-    with urlopen(f"https://argos-net.com/v1/{MODEL}.argosmodel", timeout=90) as response:
-        with part.open("wb") as output:
-            copyfileobj(response, output)
-    if not verified(part):
-        raise ValueError("Argos 模型校验失败")
-    part.replace(ARCHIVE)
-    return ARCHIVE
+    for url in MODEL_URLS:
+        try:
+            with urlopen(url, timeout=60) as response, part.open("wb") as output:
+                copyfileobj(response, output)
+            if not verified(part):
+                raise ValueError("Argos 模型校验失败")
+            part.replace(ARCHIVE)
+            return ARCHIVE
+        except (OSError, HTTPException, ValueError) as error:
+            print(f"模型下载未完成 {url} {error}")
+    raise RuntimeError("没有可用且校验通过的 Argos 模型")
 
 
 def prepare(title):

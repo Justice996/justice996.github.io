@@ -337,10 +337,6 @@ export const sidebar = [
                 link: '/life/seek.md',
             },
             {
-                text: '25岁生日',
-                link: '/life/birthday25.md',
-            },
-            {
                 text: '投喂流浪猫',
                 link: '/life/strayCat.md',
             },
@@ -363,14 +359,6 @@ export const sidebar = [
             {
                 text: '小橘拉屎在猫砂盆外面',
                 link: '/life/catpoop.md',
-            },
-            {
-                text: '2024520',
-                link: '/life/LoveDay.md',
-            },
-            {
-                text: '0522随笔',
-                link: '/life/Journal0522.md',
             },
             {
                 text: '如何提高创造力?',

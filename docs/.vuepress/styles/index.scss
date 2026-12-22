@@ -55,8 +55,8 @@
 }
 
 /* 暗黑模式下的导航栏样式 */
-html.dark .theme-container .vp-navbar {
-  background: rgba(202, 212, 230, 0.5) !important;
+html[data-theme="dark"] .theme-container .vp-navbar {
+  background: rgba(25, 31, 43, .87) !important;
 }
 
 /* 导航栏链接字体样式 */
@@ -70,6 +70,19 @@ html.dark .theme-container .vp-navbar {
 
 .vp-navbar .auto-link:hover {
   color: var(--vp-c-accent);
+}
+
+@media (min-width: 720px) and (max-width: 1040px) {
+  .vp-navbar .auto-link { font-size: 14px; }
+  .vp-navbar .vp-nav-item { margin-inline: .2rem; }
+  .vp-navbar .DocSearch-Button-Keys { display: none; }
+}
+
+@media (min-width: 720px) and (max-width: 880px) {
+  .vp-navbar .DocSearch-Button-Placeholder { display: none; }
+  .vp-navbar .vp-nav-item { margin-inline: .1rem; }
+  .vp-navbar .vp-nav-item > .auto-link { padding-inline: .12rem; }
+  .vp-navbar .vp-site-name { font-size: 1.1rem; }
 }
 
 /* 提示词页面：代码块内长行自动换行，便于窄屏阅读；复制出来的文本不受影响 */

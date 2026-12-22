@@ -77,6 +77,9 @@ def open_practice(page, url, mobile=False):
     page.goto(url)
     if mobile:
         page.locator(".vp-toggle-navbar-button").click()
+        page.locator("#nav-screen").get_by_role("button", name="工具箱").click()
+    else:
+        page.locator("#navbar").get_by_role("button", name="工具箱").hover()
     links = page.locator("#nav-screen" if mobile else "#navbar").get_by_role("link")
     entry = links.filter(has_text="腹式呼吸")
     entry.wait_for()

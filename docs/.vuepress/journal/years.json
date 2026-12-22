@@ -1,0 +1,26 @@
+[
+  {
+    "year": "2026",
+    "title": "从前端走进后端",
+    "text": "八月重新练习递归，九月把 Java 和 Spring Boot 的学习过程整理成了上下两篇笔记。从读懂一个接口，到找出测试没覆盖的错误，记录里多了不少亲手调试的细节。",
+    "links": ["/skill/java/javaBackend02.html", "/skill/recursive/recursiveLog.html"]
+  },
+  {
+    "year": "2025",
+    "title": "关于学习，也关于自己",
+    "text": "二月整理了关于学习能力的问答。八月的《人的自我寻求》笔记，留下了关于选择、勇气和责任的段落。",
+    "links": ["/read/manself.html", "/aiQuestion/imporveStudy.html"]
+  },
+  {
+    "year": "2024",
+    "title": "从引体向上想到学习",
+    "text": "练引体向上时，总觉得八个就是极限。一次多做了几个，才发现自己给自己设了限。九月的随笔从这件小事写起，回看了面对新技能时的犹豫。",
+    "links": ["/life/thinkMyself.html", "/read/EmotionalIIntelligence.html"]
+  },
+  {
+    "year": "2023",
+    "title": "博客的第一年",
+    "text": "七月写下前端开发笔记和生活随笔。秋天从队列、链表一路学到树和图，也记下了第一次理解递归时的困惑。",
+    "links": ["/skill/recursive/recursive.html", "/read/TheCafeattheEndoftheWorld.html"]
+  }
+]

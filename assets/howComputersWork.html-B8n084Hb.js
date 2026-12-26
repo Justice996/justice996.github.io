@@ -1,0 +1,22 @@
+import{B as n,c as e,C as a,o as i}from"./app-Cp398dDE.js";const t={};function p(l,s){return i(),e("div",null,s[0]||(s[0]=[a(`<h1 id="《计算机是如何跑起来的》里的石头剪刀布" tabindex="-1"><a class="header-anchor" href="#《计算机是如何跑起来的》里的石头剪刀布"><span>《计算机是如何跑起来的》里的石头剪刀布</span></a></h1><p>书中用 VBScript 实现了一个石头剪刀布小游戏。我在 Windows 10 上的运行步骤如下。</p><ol><li>新建一个扩展名为 <code>.vbs</code> 的文件。</li><li>复制下面的代码，选择 ANSI 编码并保存。</li><li>双击文件运行。</li></ol><div class="language-vbs line-numbers-mode" data-highlighter="shiki" data-ext="vbs" style="--shiki-light:#383A42;--shiki-dark:#abb2bf;--shiki-light-bg:#FAFAFA;--shiki-dark-bg:#282c34;"><pre class="shiki shiki-themes one-light one-dark-pro vp-code"><code class="language-vbs"><span class="line"><span>Dim gesture(2)</span></span>
+<span class="line"><span>gesture(0) = &quot;石头&quot;</span></span>
+<span class="line"><span>gesture(1) = &quot;剪刀&quot;</span></span>
+<span class="line"><span>gesture(2) = &quot;布&quot;</span></span>
+<span class="line"><span>wins = 0</span></span>
+<span class="line"><span>Randomize</span></span>
+<span class="line"><span>MsgBox &quot;石头剪刀布游戏 v1 by Justice&quot;</span></span>
+<span class="line"><span>For i = 1 To 5</span></span>
+<span class="line"><span>  user = CInt(InputBox(&quot;0:石头、1：剪刀、2：布&quot;))</span></span>
+<span class="line"><span>  computer = CInt(Rnd *2)</span></span>
+<span class="line"><span>  s=&quot;玩家：&quot;&amp;gesture(user) &amp;&quot;计算机：&quot;&amp;gesture(computer)</span></span>
+<span class="line"><span>  If user = computer Then</span></span>
+<span class="line"><span>    MsgBox s&amp;&quot;...平局！&quot;</span></span>
+<span class="line"><span>  ElseIf computer=(user+1) Mod 3 Then</span></span>
+<span class="line"><span>    MsgBox s &amp; &quot;玩家获胜！&quot;</span></span>
+<span class="line"><span>    wins = wins+1</span></span>
+<span class="line"><span>  Else</span></span>
+<span class="line"><span>    MsgBox s &amp;&quot;计算机获胜&quot;</span></span>
+<span class="line"><span>  End If</span></span>
+<span class="line"><span>Next</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>MsgBox &quot;玩家获胜次数：&quot;&amp; wins</span></span></code></pre><div class="line-numbers" aria-hidden="true" style="counter-reset:line-number 0;"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div>`,4)]))}const r=n(t,[["render",p]]),c=JSON.parse('{"path":"/read/howComputersWork.html","title":"《计算机是如何跑起来的》里的石头剪刀布","lang":"zh-CN","frontmatter":{"description":"《计算机是如何跑起来的》里的石头剪刀布 书中用 VBScript 实现了一个石头剪刀布小游戏。我在 Windows 10 上的运行步骤如下。 新建一个扩展名为 .vbs 的文件。 复制下面的代码，选择 ANSI 编码并保存。 双击文件运行。","head":[["script",{"type":"application/ld+json"},"{\\"@context\\":\\"https://schema.org\\",\\"@type\\":\\"Article\\",\\"headline\\":\\"《计算机是如何跑起来的》里的石头剪刀布\\",\\"image\\":[\\"\\"],\\"dateModified\\":\\"2026-12-22T07:26:34.000Z\\",\\"author\\":[]}"],["meta",{"property":"og:url","content":"https://justice996.github.io/read/howComputersWork.html"}],["meta",{"property":"og:site_name","content":"Justice的博客"}],["meta",{"property":"og:title","content":"《计算机是如何跑起来的》里的石头剪刀布"}],["meta",{"property":"og:description","content":"《计算机是如何跑起来的》里的石头剪刀布 书中用 VBScript 实现了一个石头剪刀布小游戏。我在 Windows 10 上的运行步骤如下。 新建一个扩展名为 .vbs 的文件。 复制下面的代码，选择 ANSI 编码并保存。 双击文件运行。"}],["meta",{"property":"og:type","content":"article"}],["meta",{"property":"og:locale","content":"zh-CN"}],["meta",{"property":"og:updated_time","content":"2026-12-22T07:26:34.000Z"}],["meta",{"property":"article:modified_time","content":"2026-12-22T07:26:34.000Z"}],["link",{"rel":"canonical","href":"https://justice996.github.io/read/howComputersWork.html"}]]},"git":{"createdTime":1690971595000,"updatedTime":1797924394000,"contributors":[{"name":"justice","username":"justice","email":"1393080039@qq.com","commits":2,"url":"https://github.com/justice"}]},"readingTime":{"minutes":0.62,"words":185},"filePathRelative":"read/howComputersWork.md","excerpt":"","autoDesc":true}');export{r as comp,c as data};

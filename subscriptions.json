@@ -1,0 +1,798 @@
+[
+  {
+    "id": "ruanyifeng",
+    "label": "阮一峰",
+    "name": "阮一峰的网络日志",
+    "site": "https://www.ruanyifeng.com/blog/",
+    "feed": "https://feeds.feedburner.com/ruanyifeng",
+    "articles": [
+      {
+        "title": "科技爱好者周刊（第 425 期）：数学末日",
+        "link": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+        "link": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+        "link": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+        "date": "2026-12-11"
+      },
+      {
+        "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+        "link": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
+        "link": "https://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
+        "date": "2026-11-27"
+      },
+      {
+        "title": "科技爱好者周刊（第 420 期）：最分心的一年",
+        "link": "https://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html",
+        "date": "2026-11-20"
+      }
+    ]
+  },
+  {
+    "id": "hacker-news",
+    "label": "Hacker News",
+    "name": "Hacker News",
+    "site": "https://news.ycombinator.com/",
+    "feed": "https://hnrss.org/frontpage",
+    "translate": true,
+    "articles": [
+      {
+        "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+        "link": "https://mindstalk.net/vinge/vinge-sing.html",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51056536",
+        "titleZh": "《即将到来的科技流派》,弗农·温格(1993年)"
+      },
+      {
+        "title": "In-browser STM32 bare metal Arduino-like IDE",
+        "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51056331",
+        "titleZh": "浏览器 STM32 裸金属 Arduino 类似 IDE"
+      },
+      {
+        "title": "Thin NbP wires outperform copper in computer chips",
+        "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51055742",
+        "titleZh": "微小的NbP线在计算机芯片中超过铜"
+      },
+      {
+        "title": "Dolphin Progress Release 2612",
+        "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51055724",
+        "titleZh": "海豚进展 第2612号发布"
+      },
+      {
+        "title": "Bash is the only tool a coding agent needs",
+        "link": "https://ytimesy.com/blog/bash-only",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51055600",
+        "titleZh": "Bash是编码代理工具需要的唯一工具"
+      },
+      {
+        "title": "Hardening Neural Networks for Space",
+        "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51055548",
+        "titleZh": "空间硬化神经网络"
+      },
+      {
+        "title": "Evil Attractor States in LLMs",
+        "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51054983",
+        "titleZh": "LLMs 中的邪恶吸引国"
+      },
+      {
+        "title": "150 Years of the Telephone",
+        "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51054657",
+        "titleZh": "150年的电话"
+      },
+      {
+        "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+        "link": "https://github.com/daedlock/hyperbox",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51053511",
+        "titleZh": "Daedlock/hyperbox:超快电子邮件客户端. Linux, macOS和Windows"
+      },
+      {
+        "title": "I Built a Ruby Compiler",
+        "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51053272",
+        "titleZh": "我建了一个Ruby编译器"
+      },
+      {
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51053188",
+        "titleZh": "Anthropic雇员证实了Opus 5.6对规则和护栏的偏执"
+      },
+      {
+        "title": "Ask HN: What fiction books have you been reading in 2026?",
+        "link": "https://news.ycombinator.com/item?id=51053147",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51053147",
+        "titleZh": "HN 提问 · 你在2026年读过什么虚构的书?"
+      },
+      {
+        "title": "Hy4.1 Flash",
+        "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51053113",
+        "titleZh": "Hy4.1 闪光"
+      },
+      {
+        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+        "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51052363",
+        "titleZh": "宇航员进行平安夜太空行走,以修复ISS"
+      },
+      {
+        "title": "Challenging projects every programmer should try (2019)",
+        "link": "https://austinhenley.com/blog/challengingprojects.html",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51052301",
+        "titleZh": "挑战项目 每个程序员应该尝试 (2019)"
+      },
+      {
+        "title": "Freenet 1.0",
+        "link": "https://freenet.org/about/news/freenet-1-0/",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51052051",
+        "titleZh": "Freenet 1.0 版"
+      },
+      {
+        "title": "World's largest telescope dome perform its first half-turn",
+        "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51051998",
+        "titleZh": "世界最大的望远镜穹顶 进行第一个半圆"
+      },
+      {
+        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "link": "https://github.com/italianconcerto/roguelm",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51051890",
+        "titleZh": "HN 展示 · Rogue – 在不使用拒绝向量的情况下编辑开放量级语言模型"
+      },
+      {
+        "title": "Leonard Bernstein – What is a Melody? [video]",
+        "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51051835",
+        "titleZh": "Leonard Bernstein – Melody是什么? [视频]"
+      },
+      {
+        "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+        "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+        "date": "2026-12-26",
+        "comments": "https://news.ycombinator.com/item?id=51051727",
+        "titleZh": "Google如何构建一个带有ADK和MCP的数据中心供应链AI平台."
+      }
+    ]
+  },
+  {
+    "id": "tw93",
+    "label": "Tw93",
+    "name": "Tw93 的博客",
+    "site": "https://tw93.fun/",
+    "feed": "https://tw93.fun/feed.xml",
+    "articles": [
+      {
+        "title": "我在杭州吃过的 32 家最好吃的店",
+        "link": "https://tw93.fun/2026-12-14/hangzhou-food.html",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "2026 年我买到的 36 件好东西",
+        "link": "https://tw93.fun/2026-12-04/goods.html",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "2026 年我的常用 Mac 软件",
+        "link": "https://tw93.fun/2026-11-23/mac-apps.html",
+        "date": "2026-11-23"
+      },
+      {
+        "title": "我的 10 条人生最佳实践",
+        "link": "https://tw93.fun/2026-11-03/senior.html",
+        "date": "2026-11-03"
+      },
+      {
+        "title": "2026 年，我的 21 条 AI Coding 最佳实践",
+        "link": "https://tw93.fun/2026-10-29/practice.html",
+        "date": "2026-10-29"
+      },
+      {
+        "title": "在快 AI 时代，我是怎么把 Mole 做成一款慢产品的？",
+        "link": "https://tw93.fun/2026-10-26/mole-product.html",
+        "date": "2026-10-26"
+      },
+      {
+        "title": "你不知道的客户端开发：AI 时代下的选型、原生与借力",
+        "link": "https://tw93.fun/2026-10-22/desktop.html",
+        "date": "2026-10-22"
+      },
+      {
+        "title": "Mole 出 Mac 版后，用户教会了我做产品",
+        "link": "https://tw93.fun/2026-08-16/mole-mac.html",
+        "date": "2026-08-16"
+      },
+      {
+        "title": "你不知道的具身智能：从小机器狗到 Optimus",
+        "link": "https://tw93.fun/2026-06-07/robot.html",
+        "date": "2026-06-07"
+      },
+      {
+        "title": "你不知道的 GEO：AI 可见性的原理、实践与取舍",
+        "link": "https://tw93.fun/2026-05-01/ai-visibility.html",
+        "date": "2026-05-01"
+      }
+    ]
+  },
+  {
+    "id": "simon",
+    "label": "Simon Willison",
+    "name": "Simon Willison’s Weblog",
+    "site": "https://simonwillison.net/",
+    "feed": "https://simonwillison.net/atom/everything/",
+    "translate": true,
+    "articles": [
+      {
+        "title": "Pelican brass band Christmas carols",
+        "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+        "date": "2026-12-25",
+        "titleZh": "柠檬黄铜乐队 圣诞颂歌"
+      },
+      {
+        "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+        "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+        "date": "2026-12-25",
+        "titleZh": "我如何构建和发布 Datasette 插件( Datasette 基督25日)"
+      },
+      {
+        "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+        "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+        "date": "2026-12-25",
+        "titleZh": "在 dbshare.town(Datasette Advent Day 24)上与他人共享 SQLite 数据库."
+      },
+      {
+        "title": "Datasette Edit (Datasette Advent Day 23)",
+        "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+        "date": "2026-12-24",
+        "titleZh": "Datasette 编辑( Datasette 纪念日 23)"
+      },
+      {
+        "title": "Quoting Boris Cherny",
+        "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+        "date": "2026-12-23",
+        "titleZh": "引述 Boris Cherny"
+      },
+      {
+        "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+        "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+        "date": "2026-12-23",
+        "titleZh": "使用 Datasette 中的 OpenTeleometry Traces 来修正慢 SQL( Datasette Advent Day 22)"
+      },
+      {
+        "title": "datasette-export-database 0.3a3",
+        "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+        "date": "2026-12-23",
+        "titleZh": "datasette-export-database 0.3a3 版"
+      },
+      {
+        "title": "llm-anthropic 0.32",
+        "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+        "date": "2026-12-23",
+        "titleZh": "llm-anthropic 0.32 版"
+      },
+      {
+        "title": "asgi-gzip 0.4",
+        "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+        "date": "2026-12-23",
+        "titleZh": "asgi-gzip 0.4 版"
+      },
+      {
+        "title": "Quoting Artificial Analysis",
+        "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+        "date": "2026-12-22",
+        "titleZh": "引述 Artificial Analysis"
+      },
+      {
+        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "date": "2026-12-22",
+        "titleZh": "Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 肯让你用上它们"
+      },
+      {
+        "title": "Datasette Files (Datasette Advent Day 21)",
+        "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+        "date": "2026-12-22",
+        "titleZh": "Datasette 文件管理（Datasette 降临节日历第 21 天）"
+      },
+      {
+        "title": "Fetching and streaming user-provided URLs with safehttpx",
+        "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+        "date": "2026-12-21",
+        "titleZh": "以 safehttpx 获取和流传用户提供的 URL"
+      },
+      {
+        "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+        "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+        "date": "2026-12-21",
+        "titleZh": "<datasette-lite> Web 组件（Datasette 降临节日历第 20 天）"
+      },
+      {
+        "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+        "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+        "date": "2026-12-20",
+        "titleZh": "如何用 Datasette 构建 datasette.io 和降临节日历（第 19 天）"
+      },
+      {
+        "title": "Quoting Maciej Cegłowski",
+        "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+        "date": "2026-12-20",
+        "titleZh": "引述 Maciej Cegłowski"
+      },
+      {
+        "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+        "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+        "date": "2026-12-19",
+        "titleZh": "搜索开放数据门户，将数据导入 Datasette（降临节日历第 18 天）"
+      },
+      {
+        "title": "datasette-import-from-url 0.1a1",
+        "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+        "date": "2026-12-19",
+        "titleZh": "datasette-import-from-url 0.1a1 版"
+      },
+      {
+        "title": "datasette-open-data-search 0.1a0",
+        "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+        "date": "2026-12-19",
+        "titleZh": "datasette-open-data-search 0.1a0 版"
+      },
+      {
+        "title": "ijson-pyodide 3.6.0.post1",
+        "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+        "date": "2026-12-19",
+        "titleZh": "ijson-pyodide 3.6.0.post1 版"
+      },
+      {
+        "title": "datasette-unsafe-root-for-all 0.1a0",
+        "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+        "date": "2026-12-18",
+        "titleZh": "datasette-unsafe-root-for-all 0.1a0 版"
+      },
+      {
+        "title": "Quoting Hang Xu",
+        "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+        "date": "2026-12-18",
+        "titleZh": "引述 Hang Xu"
+      },
+      {
+        "title": "llm-openai-via-codex 0.1a1",
+        "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+        "date": "2026-12-18",
+        "titleZh": "llm-openai-via-codex 0.1a1 版"
+      },
+      {
+        "title": "Quoting Gilad Edelman",
+        "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+        "date": "2026-12-18",
+        "titleZh": "引述 Gilad Edelman"
+      },
+      {
+        "title": "UK mountains in the Grand Canyon",
+        "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+        "date": "2026-12-18",
+        "titleZh": "大峡谷里的英国山峰"
+      },
+      {
+        "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+        "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+        "date": "2026-12-18",
+        "titleZh": "Datasette Paper：在 Datasette 中协作编辑 Markdown 文档（降临节日历第 17 天）"
+      },
+      {
+        "title": "datasette-enrichments-re2 0.2a0",
+        "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+        "date": "2026-12-17",
+        "titleZh": "datasette-enrichments-re2 0.2a0 版"
+      },
+      {
+        "title": "re2-pyodide v1.1.20261208",
+        "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+        "date": "2026-12-17",
+        "titleZh": "re2-pyodide v1.1.20261208 版"
+      },
+      {
+        "title": "Datasette Enrichments (Datasette Advent Day 16)",
+        "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+        "date": "2026-12-17",
+        "titleZh": "Datasette 数据增强功能（降临节日历第 16 天）"
+      }
+    ]
+  },
+  {
+    "id": "anyway",
+    "label": "安妮薇看看",
+    "name": "安妮薇看看",
+    "site": "https://anyway.fm/now/",
+    "feed": "https://anyway.fm/news/rss.xml",
+    "digestIssues": 3,
+    "articles": [
+      {
+        "title": "Anyway.FM 听众现状调查 2026",
+        "link": "https://wj.qq.com/s2/29079799/u0i7/",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Visa 这次品牌更新里用到的定制字体",
+        "link": "https://displaay.net/custom/visa",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "Slop Sans 字体",
+        "link": "https://www.mixfont.com/experiments/slop-sans",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "上海地铁中山公园站导视改版",
+        "link": "https://m.online.sh.cn/hot/content/2026-11/27/content_10507951.htm",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "失眠曲奇的品牌设计案例",
+        "link": "https://andwalsh.com/work/all/insomnia-cookies/",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "本台群友的小红书账号观察室 Anyway.Red",
+        "link": "https://anyway-red.xiangsu.fun/",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "纽约市的每一条狗",
+        "link": "https://everydog.nyc/",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "1961 年福特雷鸟的宣传册",
+        "link": "https://xr793.com/wp-content/uploads/2021/10/1961-Ford-Thunderbird-Booklet.pdf#page=5",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "好玩的字体：游戏中的无衬线美学",
+        "link": "https://mp.weixin.qq.com/s/neLtYUqiLHg14gAoWlr2kA",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "很可爱的一款字体和官方发布网页",
+        "link": "https://allo.joshpuckett.me/",
+        "date": "2026-12-16"
+      },
+      {
+        "title": "纪录片《Metro：微软最大胆的设计》",
+        "link": "https://www.youtube.com/watch?v=MYyyhAhHgT8",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "潘通发布了 2027 年度色 Aqua Splash（水漾蓝）",
+        "link": "https://www.pantonecn.com/color-of-the-year/2027",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "用近百份界面规范翻一遍 UI 史",
+        "link": "https://aresluna.org/ui-style-guides/",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "JR 东日本 LED 专用字体",
+        "link": "https://www.gk-design.co.jp/GK_Report/GKReport_20.pdf#page=11",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "从随身听到跑车都能按年份逛的博物馆",
+        "link": "https://museumofeveryth.ing/",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "来参加一场事关设计师职业尊严的眼力测试",
+        "link": "https://xhslink.cn/o/1SKq84BxFm2",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "又是一个无人在意的角落里，Espresso 更新了",
+        "link": "https://ixian.au/espresso/",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "比回形针还小的相机 Pocket Obscura",
+        "link": "https://petapixel.com/2026/11/17/photographer-sets-world-record-with-tiny-film-camera/",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "Cursor 走了，只留下了字体",
+        "link": "https://mp.weixin.qq.com/s/u2ZAaz4V3VeTQBvIjnnIOQ",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "LUV 原型车的车载交互设计 Case Study",
+        "link": "https://blingbling.studio/work/luv",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "在线版澳门百年炮竹包装图鉴",
+        "link": "https://assets.sandsresortsmacao.cn/ebook/event/A-Century-of-Iec-Long-Firecracker-Factory-in-Radiance/index.html",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "一款试图让 AI「读错字」的字体",
+        "link": "https://shieldfont.org/",
+        "date": "2026-11-23"
+      },
+      {
+        "title": "《像乌鸦一样思考》，像打工人一样睡着",
+        "link": "https://b23.tv/ep120875",
+        "date": "2026-11-23"
+      },
+      {
+        "title": "在浏览器里体验不同车辆引擎的声音",
+        "link": "https://keir.is/revving",
+        "date": "2026-11-23"
+      },
+      {
+        "title": "145 种看（不清）时间的方法",
+        "link": "https://1-145.non-objective.works/",
+        "date": "2026-11-23"
+      },
+      {
+        "title": "禁用按钮该不该可以点？",
+        "link": "https://www.hipuku.dev/writing/where-the-disabled-button-got-its-rule",
+        "date": "2026-11-23"
+      },
+      {
+        "title": "收集汽车中控和仪表盘照片的网站 Car Interfaces",
+        "link": "https://carinterfaces.com/",
+        "date": "2026-11-23"
+      },
+      {
+        "title": "一套非常像素的品牌设计案例 —— Appy",
+        "link": "https://www.lotipa.com/featured-work/appy",
+        "date": "2026-11-23"
+      },
+      {
+        "title": "无人在意的角落里，Alfred 6 来了",
+        "link": "https://www.alfredapp.com/whats-new/",
+        "date": "2026-11-23"
+      },
+      {
+        "title": "专访日本摄影师滨田英明：那些你以为不重要的片段，都是时间留下的余白",
+        "link": "https://www.wowlavie.com/article/260027612",
+        "date": "2026-11-23"
+      }
+    ]
+  },
+  {
+    "id": "ezindie",
+    "label": "Ezindie",
+    "name": "独立开发变现周刊",
+    "site": "https://www.ezindie.com/",
+    "feed": "https://www.ezindie.com/feed/rss.xml",
+    "articles": [
+      {
+        "title": "独立开发变现周刊（第171期） : 一句提示生成落地页，月入5万美元",
+        "link": "https://www.ezindie.com/weekly/issue-171",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "独立开发变现周刊（第170期） : 邮件工具2个月收入7773美元",
+        "link": "https://www.ezindie.com/weekly/issue-170",
+        "date": "2026-12-15"
+      },
+      {
+        "title": "独立开发变现周刊（第169期） : 付费插队做到3万美元每月",
+        "link": "https://www.ezindie.com/weekly/issue-169",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "独立开发变现周刊（第168期） : 预算管理，月入2万美元",
+        "link": "https://www.ezindie.com/weekly/issue-168",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "独立开发变现周刊（第167期） : 世界排名第一的闹钟App，年入3400万美元",
+        "link": "https://www.ezindie.com/weekly/issue-167",
+        "date": "2026-11-26"
+      },
+      {
+        "title": "独立开发变现周刊（第166期） : 开源AI创业系统，11周创收110万美元",
+        "link": "https://www.ezindie.com/weekly/issue-166",
+        "date": "2026-11-19"
+      },
+      {
+        "title": "独立开发变现周刊（第165期） : AI视频代运营：月入3.8万美元",
+        "link": "https://www.ezindie.com/weekly/issue-165",
+        "date": "2026-11-12"
+      },
+      {
+        "title": "独立开发变现周刊（第164期） : Directify达5万美元年收入的独立SaaS",
+        "link": "https://www.ezindie.com/weekly/issue-164",
+        "date": "2026-11-05"
+      },
+      {
+        "title": "独立开发变现周刊（第163期） : 单人公司被Anthropic收购 Pipeline-in-a-Person",
+        "link": "https://www.ezindie.com/weekly/issue-163",
+        "date": "2026-10-29"
+      },
+      {
+        "title": "独立开发变现周刊（第162期） : 5招反常识策略狂揽90万美元MRR",
+        "link": "https://www.ezindie.com/weekly/issue-162",
+        "date": "2026-10-22"
+      },
+      {
+        "title": "独立开发变现周刊（第161期） : X原创内容奖励首周入账92.18美元",
+        "link": "https://www.ezindie.com/weekly/issue-161",
+        "date": "2026-10-15"
+      },
+      {
+        "title": "独立开发变现周刊（第160期） : ChatGPT插件单周新增50万美元",
+        "link": "https://www.ezindie.com/weekly/issue-160",
+        "date": "2026-10-08"
+      },
+      {
+        "title": "独立开发变现周刊（第159期） : 300万美元年收入面试神器",
+        "link": "https://www.ezindie.com/weekly/issue-159",
+        "date": "2026-09-30"
+      }
+    ]
+  },
+  {
+    "id": "fs",
+    "label": "Farnam Street",
+    "name": "Farnam Street",
+    "site": "https://fs.blog/",
+    "feed": "https://fs.blog/feed/",
+    "translate": true,
+    "articles": [
+      {
+        "title": "Year In Review: The Knowledge Project",
+        "link": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
+        "date": "2026-12-17",
+        "titleZh": "《The Knowledge Project》年度回顾"
+      },
+      {
+        "title": "Ron Johnson: Building the Apple Store with Steve Jobs",
+        "link": "https://fs.blog/knowledge-project-podcast/ron-johnson/",
+        "date": "2026-12-03",
+        "titleZh": "罗恩·约翰逊：和史蒂夫·乔布斯一起打造 Apple Store"
+      },
+      {
+        "title": "[Outliers] How to Persuade Like David Ogilvy",
+        "link": "https://fs.blog/knowledge-project-podcast/outliers-david-ogilvy/",
+        "date": "2026-11-26",
+        "titleZh": "《Outliers》如何像大卫·奥格威一样说服他人"
+      },
+      {
+        "title": "Bing Gordon: Learning From Bezos, Jobs, and Spielberg",
+        "link": "https://fs.blog/knowledge-project-podcast/bing-gordon/",
+        "date": "2026-11-19",
+        "titleZh": "宾·戈登：向贝索斯、乔布斯和斯皮尔伯格学习"
+      },
+      {
+        "title": "Jon McNeill: How Elon Musk Makes Decisions",
+        "link": "https://fs.blog/knowledge-project-podcast/jon-mcneill/",
+        "date": "2026-11-05",
+        "titleZh": "乔恩·麦克尼尔：埃隆·马斯克如何做决策"
+      },
+      {
+        "title": "[Outliers] K.C. Irving: Competing with Giants",
+        "link": "https://fs.blog/knowledge-project-podcast/outliers-kc-irving/",
+        "date": "2026-10-29",
+        "titleZh": "《Outliers》K.C. 欧文：与巨头竞争"
+      },
+      {
+        "title": "The Science of Doing Your Best Work | Steven Kotler",
+        "link": "https://fs.blog/knowledge-project-podcast/steven-kotler/",
+        "date": "2026-10-22",
+        "titleZh": "如何发挥最佳工作水平？背后的科学原理｜史蒂文·科特勒"
+      },
+      {
+        "title": "Ryan Serhant: How to Get People to Say Yes",
+        "link": "https://fs.blog/knowledge-project-podcast/ryan-serhant/",
+        "date": "2026-10-08",
+        "titleZh": "瑞安·瑟汉特：如何让人愿意说「好」"
+      },
+      {
+        "title": "[Outliers] Charlie Munger’s Interview with Todd Combs",
+        "link": "https://fs.blog/knowledge-project-podcast/outliers-munger-combs/",
+        "date": "2026-10-01",
+        "titleZh": "《Outliers》查理·芒格专访托德·康布斯"
+      },
+      {
+        "title": "Bill Ackman: The Biggest Fight of His Life",
+        "link": "https://fs.blog/knowledge-project-podcast/bill-ackman-2/",
+        "date": "2026-09-24",
+        "titleZh": "比尔·阿克曼：一生中最艰难的一仗"
+      },
+      {
+        "title": "Tobi Lütke: AI Agents, Better Decisions, and the Future of Work",
+        "link": "https://fs.blog/knowledge-project-podcast/tobi-lutke-3/",
+        "date": "2026-09-10",
+        "titleZh": "托比·吕特克：AI 智能体、更好的决策与工作的未来"
+      },
+      {
+        "title": "Steve Jobs in Exile",
+        "link": "https://fs.blog/knowledge-project-podcast/geoffrey-cain/",
+        "date": "2026-08-27",
+        "titleZh": "史蒂夫·乔布斯离开苹果的岁月"
+      },
+      {
+        "title": "Roblox CEO David Baszucki: How to Make Better Decisions by Fixing Yourself First",
+        "link": "https://fs.blog/knowledge-project-podcast/david-baszucki/",
+        "date": "2026-08-13",
+        "titleZh": "Roblox 首席执行官 David Baszucki：先改变自己，再做出更好的决策"
+      },
+      {
+        "title": "The Mindset Behind Building a Great Little Business | Brad Jacobs",
+        "link": "https://fs.blog/knowledge-project-podcast/brad-jacobs-2/",
+        "date": "2026-07-30",
+        "titleZh": "打造一家出色小企业所需的思维方式｜布拉德·雅各布斯"
+      },
+      {
+        "title": "[Outliers] John D. Rockefeller: The Principles Behind The Greatest Fortune in History",
+        "link": "https://fs.blog/knowledge-project-podcast/outliers-john-d-rockefeller/",
+        "date": "2026-07-23",
+        "titleZh": "《Outliers》约翰·D·洛克菲勒：史上最大财富背后的原则"
+      },
+      {
+        "title": "Truth Over Feelings: Inside Opendoor’s Turnaround",
+        "link": "https://fs.blog/knowledge-project-podcast/kaz-nejatian/",
+        "date": "2026-07-16",
+        "titleZh": "事实比感受更重要：走进 Opendoor 的转型历程"
+      },
+      {
+        "title": "The Best Summary of Atlas Shrugged",
+        "link": "https://fs.blog/atlas-shrugged-summary/",
+        "date": "2026-07-09",
+        "titleZh": "《阿特拉斯耸耸肩》精华摘要"
+      },
+      {
+        "title": "The Mindset That Unlocks Your Full Potential | Dr. Gio Valiante",
+        "link": "https://fs.blog/knowledge-project-podcast/performance-psychologist-mindset/",
+        "date": "2026-07-01",
+        "titleZh": "如何用思维方式释放全部潜力｜Gio Valiante 博士"
+      },
+      {
+        "title": "How to Repair and Nourish Your Gut | Dr. Giulia Enders",
+        "link": "https://fs.blog/knowledge-project-podcast/dr-giulia-enders/",
+        "date": "2026-06-18",
+        "titleZh": "如何修复和养护肠道｜Giulia Enders 博士"
+      },
+      {
+        "title": "Mental Models That Change How You Think | Bill Gurley",
+        "link": "https://fs.blog/knowledge-project-podcast/bill-gurley/",
+        "date": "2026-06-04",
+        "titleZh": "改变思考方式的心智模型｜比尔·格利"
+      }
+    ]
+  }
+]

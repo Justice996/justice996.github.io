@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Justice的博客</title>
+  <link>https://justice996.github.io/</link>
+  <atom:link href="https://justice996.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+  <description>Justice 的技术笔记、阅读和生活随笔</description>
+  <language>zh-CN</language>
+  <item>
+    <title>Java 项目测试工程师提示词</title>
+    <link>https://justice996.github.io/vibecoding/testing/javaTestingPrompt.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/vibecoding/testing/javaTestingPrompt.html</guid>
+    <category>提示词</category>
+    <pubDate>Sat, 14 Nov 2026 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Java 后端复习笔记（上）· 语言基础与 Spring 核心</title>
+    <link>https://justice996.github.io/skill/java/javaBackend01.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/skill/java/javaBackend01.html</guid>
+    <category>技术</category>
+    <pubDate>Sun, 27 Sep 2026 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Java 后端复习笔记（下）· 数据层、事务与分布式一致性</title>
+    <link>https://justice996.github.io/skill/java/javaBackend02.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/skill/java/javaBackend02.html</guid>
+    <category>技术</category>
+    <pubDate>Sun, 27 Sep 2026 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>递归学习日志</title>
+    <link>https://justice996.github.io/skill/recursive/recursiveLog.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/skill/recursive/recursiveLog.html</guid>
+    <category>技术</category>
+    <pubDate>Sat, 29 Aug 2026 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>怎么查看本地代理转发后的实际地址？</title>
+    <link>https://justice996.github.io/skill/js/watchpoxy.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/skill/js/watchpoxy.html</guid>
+    <category>技术</category>
+    <pubDate>Sun, 16 Nov 2025 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>《人的自我寻求》读书笔记</title>
+    <link>https://justice996.github.io/read/manself.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/read/manself.html</guid>
+    <category>阅读</category>
+    <pubDate>Tue, 12 Aug 2025 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>用 JavaScript 理解面向切面编程（AOP）</title>
+    <link>https://justice996.github.io/skill/js/aop.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/skill/js/aop.html</guid>
+    <category>技术</category>
+    <pubDate>Mon, 25 Nov 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>《上瘾》读书笔记</title>
+    <link>https://justice996.github.io/read/hooked.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/read/hooked.html</guid>
+    <category>阅读</category>
+    <pubDate>Mon, 25 Nov 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>卡车的后轴为什么每侧有两个轮胎？</title>
+    <link>https://justice996.github.io/life/twoTire.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/life/twoTire.html</guid>
+    <category>生活</category>
+    <pubDate>Thu, 12 Sep 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>《情商：为什么情商比智商更重要》读书笔记</title>
+    <link>https://justice996.github.io/read/EmotionalIIntelligence.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/read/EmotionalIIntelligence.html</guid>
+    <category>阅读</category>
+    <pubDate>Wed, 11 Sep 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>学新东西时，我怎么总觉得自己做不到？</title>
+    <link>https://justice996.github.io/life/thinkMyself.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/life/thinkMyself.html</guid>
+    <category>生活</category>
+    <pubDate>Sun, 01 Sep 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>如果失业了，我能做什么？</title>
+    <link>https://justice996.github.io/life/unemployment.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/life/unemployment.html</guid>
+    <category>生活</category>
+    <pubDate>Wed, 28 Aug 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>红队威胁情报</title>
+    <link>https://justice996.github.io/cyberSecurity/redTeam/RedTeamThreatIntel.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/cyberSecurity/redTeam/RedTeamThreatIntel.html</guid>
+    <category>网络安全</category>
+    <pubDate>Tue, 06 Aug 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>一些好问题</title>
+    <link>https://justice996.github.io/life/question.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/life/question.html</guid>
+    <category>生活</category>
+    <pubDate>Tue, 06 Aug 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>《少有人走的路》读书笔记</title>
+    <link>https://justice996.github.io/read/theRoadLessTraveled.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/read/theRoadLessTraveled.html</guid>
+    <category>阅读</category>
+    <pubDate>Sun, 16 Jun 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>论独立</title>
+    <link>https://justice996.github.io/life/independent.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/life/independent.html</guid>
+    <category>生活</category>
+    <pubDate>Tue, 11 Jun 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>如何提高创造力？</title>
+    <link>https://justice996.github.io/life/HowToImproveCreativity.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/life/HowToImproveCreativity.html</guid>
+    <category>生活</category>
+    <pubDate>Fri, 24 May 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>我做过的菜</title>
+    <link>https://justice996.github.io/cookingSkills/menu.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/cookingSkills/menu.html</guid>
+    <category>厨艺入门</category>
+    <pubDate>Wed, 10 Apr 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>在 Windows 上校验文件的 MD5 和 SHA-256</title>
+    <link>https://justice996.github.io/windows/checkFIleIntegrity.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/windows/checkFIleIntegrity.html</guid>
+    <category>Windows</category>
+    <pubDate>Thu, 07 Mar 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Linux 基础知识（二）</title>
+    <link>https://justice996.github.io/cyberSecurity/LinuxFundamentalsPart2.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/cyberSecurity/LinuxFundamentalsPart2.html</guid>
+    <category>网络安全</category>
+    <pubDate>Thu, 01 Feb 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>如何研究一个问题？</title>
+    <link>https://justice996.github.io/cyberSecurity/exampleResearchQuestion.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/cyberSecurity/exampleResearchQuestion.html</guid>
+    <category>网络安全</category>
+    <pubDate>Thu, 01 Feb 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>总记不住的单词</title>
+    <link>https://justice996.github.io/english/list2.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/english/list2.html</guid>
+    <category>学英语</category>
+    <pubDate>Thu, 01 Feb 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Web Shell</title>
+    <link>https://justice996.github.io/cyberSecurity/webShell.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/cyberSecurity/webShell.html</guid>
+    <category>网络安全</category>
+    <pubDate>Mon, 15 Jan 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>挑选食材的几个小窍门</title>
+    <link>https://justice996.github.io/cookingSkills/basic.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/cookingSkills/basic.html</guid>
+    <category>厨艺入门</category>
+    <pubDate>Mon, 08 Jan 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Metasploit 基本使用</title>
+    <link>https://justice996.github.io/cyberSecurity/Metasploit.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/cyberSecurity/Metasploit.html</guid>
+    <category>网络安全</category>
+    <pubDate>Wed, 03 Jan 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>在树莓派 4B 上安装 Node.js</title>
+    <link>https://justice996.github.io/raspberry/installNodeJs.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/raspberry/installNodeJs.html</guid>
+    <category>树莓派</category>
+    <pubDate>Tue, 02 Jan 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Hydra 学习笔记</title>
+    <link>https://justice996.github.io/cyberSecurity/Hydra.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/cyberSecurity/Hydra.html</guid>
+    <category>网络安全</category>
+    <pubDate>Mon, 01 Jan 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>协议和服务器</title>
+    <link>https://justice996.github.io/cyberSecurity/ProtocolsAndServers.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/cyberSecurity/ProtocolsAndServers.html</guid>
+    <category>网络安全</category>
+    <pubDate>Mon, 01 Jan 2024 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Nmap 实时主机探测</title>
+    <link>https://justice996.github.io/cyberSecurity/Nmap.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/cyberSecurity/Nmap.html</guid>
+    <category>网络安全</category>
+    <pubDate>Thu, 28 Dec 2023 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Netcat 使用笔记</title>
+    <link>https://justice996.github.io/cyberSecurity/netCat.html</link>
+    <guid isPermaLink="true">https://justice996.github.io/cyberSecurity/netCat.html</guid>
+    <category>网络安全</category>
+    <pubDate>Thu, 28 Dec 2023 16:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>
